@@ -1,0 +1,6 @@
+edge-tts
+kokoro-onnx
+espeakng-loader
+soundfile
+pillow
+numpy
