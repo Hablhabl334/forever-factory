@@ -1,0 +1,477 @@
+{
+ "badge": "EP 6 - LA PRUEBA DE LA POSTURA DEL CABALLO",
+ "category": "tests",
+ "checklist": [
+  "LA PRUEBA",
+  "EL NÚMERO",
+  "CABLES DE CADERA Y RODILLA",
+  "TU VEREDICTO"
+ ],
+ "description": "Pies abiertos, muslos paralelos, cronómetro en marcha. La postura del caballo parece un quemador de piernas, pero lo que califica de verdad son los tendones que rodean tus caderas y tus rodillas y cómo soportan una carga larga y quieta. Haz la prueba, aprende por qué los artistas marciales la han usado durante siglos y consigue el protocolo de postura que convierte piernas temblorosas en piernas conectadas.",
+ "hashtags": [
+  "postura del caballo",
+  "ma bu",
+  "prueba de resistencia de piernas",
+  "tendones de la rodilla",
+  "entrenamiento isométrico",
+  "calistenia"
+ ],
+ "id": "006",
+ "scenes": [
+  {
+   "asset": "ren_horse_stance.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "SIN EQUIPO. SOLO TIEMPO."
+    },
+    {
+     "at": 8,
+     "kind": "chip",
+     "pos": "br",
+     "text": "MUSLOS PARALELOS"
+    },
+    {
+     "at": 14,
+     "kind": "stat",
+     "label": "ANÓTALO",
+     "pos": "tr",
+     "text": "TU TIEMPO"
+    },
+    {
+     "at": 22,
+     "kind": "fact",
+     "lines": [
+      "La quietud es la carga.",
+      "Tus tendones sostienen la postura."
+     ],
+     "pos": "br",
+     "title": "QUÉ TE MANTIENE EN PIE"
+    },
+    {
+     "at": 30,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "GUARDA TU NÚMERO"
+    }
+   ],
+   "check": 0,
+   "music": "dark",
+   "narration": "Pies bien abiertos. | Más abiertos que los hombros. | Dedos de los pies hacia el frente. | Baja lento | hasta que tus muslos | queden paralelos | al suelo. | Espalda recta. | Brazos relajados. | Pon en marcha tu cronómetro. | Ahora aguanta. | Sin levantarte. | Sin cerrar la postura. | Aguanta hasta que | tus piernas se rindan | o tu profundidad se derrumbe. | Ese tiempo | es tu número. | ¿Lo tienes? | Recuérdalo. | Esta postura | tiene siglos de antigüedad, | y parece | una prueba de piernas. | Pero tus músculos | son solo | la mitad de la historia. | La quietud | carga los tendones | que rodean tus caderas | y tus rodillas | de una forma | que ningún ejercicio en movimiento logra. | Hoy reciben su nota.",
+   "section": "LA PRUEBA",
+   "type": "art"
+  },
+  {
+   "beats": [
+    {
+     "at": 3,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "MUSLOS PARALELOS. ESPALDA RECTA."
+    },
+    {
+     "at": 9,
+     "kind": "stat",
+     "label": "ESTÁNDAR DE LA VIEJA ESCUELA",
+     "pos": "br",
+     "text": "5 MIN"
+    },
+    {
+     "at": 15,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "EL TEMBLOR ES UN DATO"
+    },
+    {
+     "at": 20,
+     "kind": "chip",
+     "pos": "br",
+     "text": "LA QUIETUD ES UNA HABILIDAD"
+    }
+   ],
+   "big": "2 MIN",
+   "card": "bignum",
+   "check": 1,
+   "label": "LA LÍNEA ENTRE LO TEMBLOROSO Y LO CONECTADO",
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Aquí está la línea. Dos minutos en una postura del caballo de verdad, muslos paralelos, espalda erguida. Menos de un minuto: tus caderas y rodillas son nuevas ante la carga sostenida, y el temblor empieza casi de inmediato. De uno a dos minutos, el sistema está aprendiendo a aguantar. Más de cinco minutos: alcanzas el estándar que las viejas escuelas de artes marciales exigían antes de enseñarte cualquier cosa elaborada. El temblor merece respeto, por cierto. No es debilidad saliendo del cuerpo. Es tu sistema nervioso rotando unidades motoras cansadas, metiéndolas y sacándolas, para mantener la posición, y cada ciclo es información sobre dónde vive de verdad tu límite.",
+   "section": "EL NÚMERO",
+   "sub": "menos de 1 min: base sin entrenar - más de 5 min: estándar de la vieja escuela",
+   "type": "card"
+  },
+  {
+   "asset": "knee_anatomy_plate.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "QUIETO NO SIGNIFICA INACTIVO"
+    },
+    {
+     "asset": "ren_horse_stance.webp",
+     "at": 11,
+     "kind": "swap"
+    },
+    {
+     "at": 14,
+     "kind": "fact",
+     "lines": [
+      "La carga isométrica alimenta los tendones.",
+      "No hace falta movimiento."
+     ],
+     "pos": "br",
+     "title": "EL EFECTO ISOMÉTRICO"
+    },
+    {
+     "at": 22,
+     "kind": "stat",
+     "label": "SOBRE EL TENDÓN DE LA RODILLA",
+     "pos": "br",
+     "text": "TIRÓN CONSTANTE"
+    },
+    {
+     "at": 30,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "CADERAS ABIERTAS, RODILLAS HACIA AFUERA"
+    },
+    {
+     "at": 37,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "LA QUIETUD CONSTRUYE CABLES"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "¿Por qué estar quieto entrena algo? Porque tus músculos nunca se apagan en esta postura. Para mantener los muslos paralelos, los cuádriceps tiran constantemente del tendón que cruza tu rótula, y los músculos de tu cadera mantienen tu pelvis abierta contra la gravedad cada segundo. Ese tirón constante y sin movimiento se llama carga isométrica, y los tendones responden a ella de maravilla. Los aguantes isométricos son una de las formas más confiables que investigadores y entrenadores de rehabilitación tienen de cargar el tejido del tendón, precisamente porque la dosis es tan controlable: sin impacto, sin impulso, solo tiempo bajo tensión. Tus rodillas se alinean hacia afuera sobre los dedos de los pies, tus caderas bajan hacia atrás y hacia abajo, y los cables que rodean ambas articulaciones reciben un tirón largo y honesto. Los músculos arden y abandonan pronto. Los tendones, cargados así día tras día, se remodelan en silencio y se vuelven más rígidos y fuertes. Las caderas también merecen su frase. Mantener la postura abierta obliga a los rotadores profundos de la cadera y a los glúteos a trabajar a longitudes largas durante minutos, una combinación que casi ningún ejercicio de gimnasio ofrece. Esos músculos dirigen tus rodillas cuando corres, cambias de dirección y aterrizas. Una cadera entrenada en la postura apunta la rodilla donde debe estar, y una rodilla que se alinea bien es una rodilla cuyos tendones se cargan de forma pareja en vez de desgarrarse por un borde.",
+   "section": "CABLES DE CADERA Y RODILLA",
+   "type": "art"
+  },
+  {
+   "asset": "ren_horse_stance.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "¿POR QUÉ EL TEMBLOR?"
+    },
+    {
+     "asset": "knee_anatomy_plate.webp",
+     "at": 11,
+     "kind": "swap"
+    },
+    {
+     "at": 15,
+     "items": [
+      [
+       "PRIMER MINUTO",
+       80,
+       "cyan"
+      ],
+      [
+       "TERCER MINUTO",
+       30,
+       "red"
+      ]
+     ],
+     "kind": "bars",
+     "pos": "br",
+     "title": "UNIDADES MOTORAS FRESCAS"
+    },
+    {
+     "at": 24,
+     "kind": "stat",
+     "label": "TU CEREBRO ROTA A LOS TRABAJADORES",
+     "pos": "tr",
+     "text": "ROTACIÓN"
+    },
+    {
+     "at": 32,
+     "kind": "chip",
+     "pos": "br",
+     "text": "RESPIRAR DESPACIO CALMA EL TEMBLOR"
+    },
+    {
+     "at": 39,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "QUÉDATE MÁS ALLÁ DEL PRIMER TEMBLOR"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Ahora el temblor, porque todos preguntan. Tu cerebro no activa un músculo con un solo interruptor grande. Recluta equipos pequeños de fibras, unidades motoras, y las rota como trabajadores por turnos. Las unidades frescas te mantienen firme. Cuando se cansan, la rotación se vuelve más tosca, los relevos se hacen torpes y empieza el temblor visible. Dos cosas lo retrasan. La primera es la rigidez del tendón: un cable más rígido desperdicia menos de cada contracción, así que las unidades duran más. La segunda es la respiración. Las exhalaciones lentas calman todo el sistema y suavizan la rotación, por eso cada tradición antigua de posturas enseña la respiración antes que el tiempo. La lección práctica: el primer temblor no es el final. Es la puerta. La mayor parte de la adaptación vive al otro lado, en los treinta segundos feos en los que la mayoría nunca se queda. Aquí hay un detalle que los viejos maestros entendían al tacto: la postura también entrena la paciencia como una cualidad física. Llega el ardor, la mente negocia, y quedarse es una decisión que se renueva cada diez segundos. Esa toma de decisiones bajo incomodidad se transfiere a cada serie dura que harás en tu vida. La postura es meditación con cronómetro, y al cronómetro no le importan tus sentimientos.",
+   "section": "CABLES DE CADERA Y RODILLA",
+   "type": "art"
+  },
+  {
+   "asset": "ren_horse_stance.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "EL PRECIO DE ENTRADA"
+    },
+    {
+     "at": 8,
+     "kind": "fact",
+     "lines": [
+      "Antes que las técnicas, la postura.",
+      "La base antes que el arte."
+     ],
+     "pos": "br",
+     "title": "SIGLOS DE ANTIGÜEDAD"
+    },
+    {
+     "asset": "knee_anatomy_plate.webp",
+     "at": 14,
+     "kind": "swap"
+    },
+    {
+     "at": 20,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "NADA DE EQUIPO QUE VENDER"
+    },
+    {
+     "at": 26,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "OLVIDADA, NO SUPERADA"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Unas palabras sobre de dónde viene esta prueba, porque eso explica el estándar de los cinco minutos. En las escuelas tradicionales de artes marciales, la postura del caballo era el precio de entrada. Los alumnos la aguantaban mientras el maestro hablaba, a veces antes de aprender un solo golpe, porque la postura construye la base sobre la que se apoya cada técnica: piernas que no abandonan, caderas que se mantienen abiertas, una mente que se queda. Los luchadores, los bailarines y el sumo conservan una versión de ella por la misma razón. El entrenamiento moderno la olvidó porque no luce bien en fotos y no puede venderse como equipo. Pero una prueba que no necesita nada, no cuesta nada y lleva siglos calificando piernas merece su lugar cerca del frente de este canal.",
+   "section": "CABLES DE CADERA Y RODILLA",
+   "type": "art"
+  },
+  {
+   "asset": "ren_horse_stance.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "MENOS MASA QUE SOSTENER"
+    },
+    {
+     "at": 11,
+     "items": [
+      [
+       "CUERPO LIGERO",
+       85,
+       "cyan"
+      ],
+      [
+       "CUERPO PESADO",
+       50,
+       "red"
+      ]
+     ],
+     "kind": "bars",
+     "pos": "br",
+     "title": "TIEMPO DE POSTURA SEGÚN TU CUERPO"
+    },
+    {
+     "at": 19,
+     "kind": "stat",
+     "label": "MÁS PRÁCTICA POR SEMANA",
+     "pos": "tr",
+     "text": "RECUPERACIÓN RÁPIDA"
+    },
+    {
+     "at": 27,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "LA RESISTENCIA FAVORECE AL LIGERO"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Tu ventaja es física simple otra vez. La postura sostiene tu peso corporal y nada más, así que un cuerpo más ligero es una factura más pequeña para los mismos tendones. Los levantadores pesados suelen derrumbarse sorprendentemente pronto aquí: sus piernas son fuertes para diez segundos de sentadilla, no para minutos de aguante, y cada kilo extra acorta el cronómetro. Tú también puedes practicar esto a diario sin destrozar tu recuperación, y eso importa más que cualquier sesión suelta. Los tendones se remodelan en respuesta a cargas frecuentes y moderadas. El chico que puede entrenar seis días por semana vence al que se destruye una sola vez. Los artistas marciales entendieron esto siglos antes que la ciencia del deporte: la postura era tarea diaria, dosis pequeñas, para siempre. Tu cuerpo fue hecho para exactamente ese ritmo. Y esa es precisamente la razón por la que ha sobrevivido a mil años de maestros que tenían todos los incentivos para eliminarla.",
+   "section": "CABLES DE CADERA Y RODILLA",
+   "type": "art"
+  },
+  {
+   "asset": "ren_horse_stance.webp",
+   "check": 3,
+   "exercise": "POSTURA DEL CABALLO",
+   "music": "drive",
+   "narration": "Baja conmigo. Pies abiertos, muslos paralelos, espalda erguida. Cuarenta y cinco segundos. Respira lento y quédate más allá del primer temblor. Vamos.",
+   "rest": 15,
+   "rounds": 3,
+   "section": "TU VEREDICTO",
+   "type": "timer",
+   "work": 45
+  },
+  {
+   "asset": "ren_horse_stance.webp",
+   "beats": [
+    {
+     "at": 5,
+     "kind": "mark",
+     "ok": false,
+     "pos": "tr",
+     "text": "POSTURA DEMASIADO CERRADA"
+    },
+    {
+     "at": 12,
+     "kind": "mark",
+     "ok": false,
+     "pos": "br",
+     "text": "MEDIA PROFUNDIDAD"
+    },
+    {
+     "asset": "knee_anatomy_plate.webp",
+     "at": 19,
+     "kind": "swap"
+    },
+    {
+     "at": 22,
+     "kind": "mark",
+     "ok": false,
+     "pos": "tr",
+     "text": "RODILLAS HACIA ADENTRO"
+    },
+    {
+     "at": 29,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "DOSIS PEQUEÑAS A DIARIO"
+    },
+    {
+     "at": 36,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "UNA PRUEBA PROFUNDA POR SEMANA"
+    },
+    {
+     "at": 41,
+     "kind": "chip",
+     "pos": "br",
+     "text": "LA FORMA ANTES QUE EL TIEMPO"
+    }
+   ],
+   "check": 3,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "El protocolo respeta la forma antes que el tiempo. Error uno: una postura cerrada que convierte la posición en un descanso. Lo abierto es honesto. Error dos: media profundidad, con los muslos cayendo como un salto de esquí. Paralelo es la prueba; cualquier cosa menos es un ejercicio distinto y más fácil. Error tres: las rodillas cayendo hacia adentro al cansarte, lo que quita la carga de los tendones y la vuelca sobre la articulación misma. Empújalas hacia afuera, sobre los dedos de los pies. El entrenamiento en sí: aguantes cortos de la postura repartidos en el día, la mayoría muy lejos del fallo, más una prueba completa y honesta por semana para medir. Añade profundidad antes de añadir minutos. Una postura más baja durante un minuto construye más que una postura superficial durante cuatro. En treinta días, tu tiempo en la prueba te dirá exactamente cómo respondieron tus caderas y tus rodillas. Una variación para añadir en la tercera semana: cada treinta segundos, sube dos centímetros y vuelve a bajar, una vez, sin romper la forma. Ese pulso diminuto recarga los tendones y rompe el muro mental, y le enseña a tus piernas que el fondo de la postura es un lugar que controlas, no un lugar que aguantas.",
+   "section": "TU VEREDICTO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_horse_stance.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "stat",
+     "label": "LUEGO REPETIMOS LA PRUEBA",
+     "pos": "br",
+     "text": "30 DÍAS"
+    },
+    {
+     "at": 10,
+     "kind": "fact",
+     "lines": [
+      "Menos de 1 min: la base es nueva.",
+      "Más de 2 min: piernas conectadas."
+     ],
+     "pos": "tr",
+     "title": "TU VEREDICTO"
+    },
+    {
+     "at": 18,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "COMENTA TU NÚMERO"
+    },
+    {
+     "at": 25,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "SOLO EL TIEMPO"
+    }
+   ],
+   "check": 3,
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Entonces, tu tiempo. Menos de un minuto: tu base está sin entrenar, y la buena noticia es que este número se mueve rápido con la práctica diaria. De uno a dos minutos: los tendones que rodean tus caderas y rodillas se están adaptando y el temblor llega más tarde cada semana. De dos a cinco minutos: estás conectado, con una base que se traslada a sentadillas, saltos y patadas. Más de cinco: estándar de la vieja escuela, los cimientos sobre los que los artistas marciales construyeron todo lo demás. Comenta tu tiempo, solo el número. Repite la prueba en treinta días, mismo ancho de postura, mismas reglas de profundidad. La quietud parece nada desde fuera. El cronómetro sabe más. Publica la pareja al repetir la prueba: tiempo viejo, tiempo nuevo. El progreso en la postura es silencioso, profundo y extrañamente adictivo una vez que la primera pareja queda en papel.",
+   "section": "TU VEREDICTO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_horse_stance.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "DOSIS PEQUEÑAS, A DIARIO"
+    },
+    {
+     "at": 4,
+     "kind": "stat",
+     "label": "COMENTA TU NÚMERO",
+     "pos": "tl",
+     "text": "POSTURA DEL CABALLO"
+    },
+    {
+     "at": 7,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "REPITE EN 30 DÍAS"
+    },
+    {
+     "at": 9,
+     "kind": "chip",
+     "pos": "bl",
+     "text": "CONFÍA EN EL NÚMERO"
+    }
+   ],
+   "check": 3,
+   "music": "calm",
+   "narration": "Postura abierta, profundidad honesta, unos minutos tranquilos al día. Esa es toda la receta, y en treinta días el cronómetro calificará tus cables otra vez. Suscríbete para las pruebas que miden lo que el entrenamiento construye de verdad. Esto es {channel}. Entrena el cable.",
+   "section": "TU VEREDICTO",
+   "type": "art"
+  }
+ ],
+ "tags": [
+  "postura del caballo",
+  "postura ma bu",
+  "resistencia de piernas",
+  "entrenamiento de tendones de la rodilla",
+  "aguantes isométricos",
+  "postura de artes marciales",
+  "fitness para chicos delgados"
+ ],
+ "thumb": {
+  "accent": "gold",
+  "asset": "ren_horse_stance.webp",
+  "big": "2 MIN",
+  "hook": "CABLES DE LAS PIERNAS"
+ },
+ "title": "Chicos delgados vs. chicos grandes: la prueba de la postura del caballo",
+ "v5": true
+}
