@@ -1,0 +1,472 @@
+{
+ "badge": "EP 1 - LA PRUEBA DE EQUILIBRIO",
+ "category": "tests",
+ "checklist": [
+  "LA PRUEBA",
+  "EL NÚMERO",
+  "NERVIOS DEL TOBILLO",
+  "LA LISTA DE SOLUCIONES"
+ ],
+ "description": "Ponte sobre una pierna y pon el cronómetro en marcha. Tu tiempo de equilibrio no es una prueba de músculo, es una prueba de nervios, y cinco errores comunes apagan los sensores de tu tobillo sin que lo notes. Aquí está lo que tu número mide de verdad, por qué cae tan rápido, y la lista de soluciones que lo mueve en semanas.",
+ "hashtags": [
+  "prueba de equilibrio",
+  "estabilidad de tobillo",
+  "propiocepción",
+  "entrenamiento de equilibrio",
+  "calistenia",
+  "entrenamiento con peso corporal"
+ ],
+ "id": "001",
+ "scenes": [
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "SIN EQUIPO"
+    },
+    {
+     "at": 8,
+     "kind": "chip",
+     "pos": "br",
+     "text": "UN PIE. UN CRONÓMETRO."
+    },
+    {
+     "at": 14,
+     "kind": "stat",
+     "label": "ANÓTALO",
+     "pos": "tr",
+     "text": "TU TIEMPO"
+    },
+    {
+     "at": 22,
+     "kind": "fact",
+     "lines": [
+      "Tu tobillo funciona con nervios,",
+      "no solo con músculo."
+     ],
+     "pos": "br",
+     "title": "EL SISTEMA OCULTO"
+    },
+    {
+     "at": 30,
+     "kind": "mark",
+     "ok": false,
+     "pos": "tr",
+     "text": "5 ERRORES EN CAMINO"
+    }
+   ],
+   "check": 0,
+   "music": "dark",
+   "narration": "Ponte de pie. | Ahora mismo. | Pies descalzos, | suelo plano. | Levanta un pie | apenas del suelo. | Rodilla suave, | sin bloquear. | Vista al frente, | brazos relajados. | Inicia tu cronómetro. | Aguanta todo | lo que puedas | sin bajar el pie. | Nada de agarrarte de la pared. | Nada de saltar en círculos. | Un intento honesto. | Ese es tu número. | ¿Lo tienes? | Recuérdalo. | Porque esta prueba tan simple | mide algo | que tus músculos no pueden fingir. | Muy dentro de tu tobillo | hay una red de nervios | que decide | si te mantienes firme | o te doblas en segundos. | Y casi todo el mundo | la entrena mal. | Cinco errores, | para ser exactos. | Hoy los nombramos. | Los corregimos. | Y al final, | tu número tendrá | su significado real.",
+   "section": "LA PRUEBA",
+   "type": "art"
+  },
+  {
+   "beats": [
+    {
+     "at": 3,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "OJOS ABIERTOS. SIN TOCAR."
+    },
+    {
+     "at": 9,
+     "kind": "stat",
+     "label": "CONTROL DE ÉLITE",
+     "pos": "br",
+     "text": "60+ SEG"
+    },
+    {
+     "at": 15,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "SIN ENTRENAR = TIENE ARREGLO"
+    },
+    {
+     "at": 20,
+     "kind": "chip",
+     "pos": "br",
+     "text": "LOS NERVIOS APRENDEN RÁPIDO"
+    }
+   ],
+   "big": "30 SEG",
+   "card": "bignum",
+   "check": 1,
+   "label": "LA LÍNEA ENTRE LO INESTABLE Y LO CONECTADO",
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Aquí está la línea. Treinta segundos en una pierna, ojos abiertos, sin tocar nada. Esa es la marca de un tobillo que informa a su cerebro rápido y con claridad. Por debajo de quince segundos, los nervios de tu tobillo simplemente no están entrenados, y no estar entrenado es el mejor problema que puedes tener, porque los nervios aprenden rápido. Entre quince y treinta, el sistema está despertando. Por encima de sesenta, tienes un nivel de control que la mayoría nunca construye, porque la mayoría nunca lo pone a prueba. Sea cual sea tu número, guárdalo. En unos minutos verás la maquinaria que hay debajo, y los cinco errores que lo mantienen bajo.",
+   "section": "EL NÚMERO",
+   "sub": "menos de 15: tobillos sin entrenar - más de 60: control de élite",
+   "type": "card"
+  },
+  {
+   "asset": "nerve_pathway_plate.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "NO ES UNA BISAGRA. ES UNA ESTACIÓN DE SENSORES."
+    },
+    {
+     "at": 10,
+     "kind": "fact",
+     "lines": [
+      "El sentido de la posición de tu cuerpo.",
+      "Funciona sin que pienses en ello."
+     ],
+     "pos": "br",
+     "title": "PROPIOCEPCIÓN"
+    },
+    {
+     "asset": "ren_balance_test.webp",
+     "at": 18,
+     "kind": "swap"
+    },
+    {
+     "at": 26,
+     "kind": "stat",
+     "label": "CORREGIDO ANTES DE QUE LO NOTES",
+     "pos": "br",
+     "text": "2 MM"
+    },
+    {
+     "at": 34,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "SEÑAL TARDE = CAÍDA"
+    },
+    {
+     "at": 40,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "EL TAMAÑO NO ARREGLA LA VELOCIDAD"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Mira tu tobillo más de cerca. No es una bisagra que solo se dobla. Es una estación de sensores. Alrededor de la articulación hay receptores diminutos que miden estiramiento, presión y posición, cientos de veces por segundo. Este sentido tiene nombre: propiocepción. Cada receptor envía señales por los nervios de tu pierna hasta tu cerebro, y tu cerebro responde al instante, activando correcciones diminutas en los músculos que rodean el tobillo. Inclínate dos milímetros de más, y el sistema te devuelve antes de que lo notes. Cuando esos sensores están finos, te ves estable sin intentarlo. Cuando están apagados, las correcciones llegan tarde, la inclinación crece, y el pie baja. El tamaño del músculo no puede arreglar una señal que llega tarde. Un músculo más grande con información lenta también se cae. Por eso tu tiempo de equilibrio es en realidad una prueba de nervios disfrazada de prueba de músculo. Y por eso importan tanto los errores que vienen después: la mayoría no son errores de fuerza. Son formas en las que la gente apaga estos sensores sin darse cuenta. Estos receptores no se gastan con el uso. Se apagan con el desuso, con años de suelos planos, zapatos gruesos y sillas haciendo el equilibrio por ti. Cada minuto descalzo sobre suelo real es un pequeño depósito de vuelta al sistema, y los depósitos son todo lo que esta prueba pide.",
+   "section": "NERVIOS DEL TOBILLO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "LOS NERVIOS SE ADAPTAN EN SEMANAS"
+    },
+    {
+     "at": 11,
+     "items": [
+      [
+       "TAMAÑO DEL MÚSCULO",
+       25,
+       "red"
+      ],
+      [
+       "VELOCIDAD DEL NERVIO",
+       85,
+       "cyan"
+      ]
+     ],
+     "kind": "bars",
+     "pos": "br",
+     "title": "QUÉ SE MUEVE PRIMERO AL ENTRENAR"
+    },
+    {
+     "asset": "nerve_pathway_plate.webp",
+     "at": 19,
+     "kind": "swap"
+    },
+    {
+     "at": 27,
+     "kind": "stat",
+     "label": "CON OJOS CERRADOS, LA MAYORÍA CAE AQUÍ",
+     "pos": "tr",
+     "text": "1/3"
+    },
+    {
+     "at": 35,
+     "kind": "mark",
+     "ok": false,
+     "pos": "br",
+     "text": "LA VISTA ES UNA MULETA"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Aquí está la buena noticia escondida en la ciencia. Los nervios se adaptan más rápido que el músculo. Hacer crecer un músculo lleva meses. Afinar una vía nerviosa puedes sentirlo en semanas, a veces en días. Cada tambaleo que sobrevives enseña a la vía. Cada corrección que funciona se refuerza, como un sendero que se recorre dos veces al día. Por eso el equilibrio es uno de los números que más rápido se mueven en este canal. Pero hay una trampa. Tu cerebro hace trampas. Si puede, se equilibra con los ojos, fijando la vista en un punto y dejando que la visión haga el trabajo. Eso es útil en la vida diaria, pero significa que los sensores del tobillo pueden seguir vagos mientras tu tiempo se ve decente. La versión con ojos cerrados de esta prueba elimina la trampa, y la mayoría de la gente cae a un tercio de su tiempo. Tenlo presente. Una buena marca con los ojos abiertos es un buen comienzo. Una buena marca con los ojos cerrados significa que el tobillo en sí está conectado. Hay un atajo de entrenamiento escondido en ese dato. Las exposiciones cortas superan a las largas. Diez tambaleos honestos repartidos en el día enseñan más a la vía que una sesión agotadora, porque los nervios frescos aprenden y los nervios cansados solo sobreviven.",
+   "section": "NERVIOS DEL TOBILLO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "CADA PASO ES UNA PRUEBA"
+    },
+    {
+     "at": 8,
+     "kind": "fact",
+     "lines": [
+      "El deporte es caer, bien atrapado.",
+      "Los tobillos hacen la atrapada."
+     ],
+     "pos": "br",
+     "title": "CAÍDA CONTROLADA"
+    },
+    {
+     "asset": "nerve_pathway_plate.webp",
+     "at": 13,
+     "kind": "swap"
+    },
+    {
+     "at": 19,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "EL MEJOR INFORMADO GANA"
+    },
+    {
+     "at": 24,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "UNA VENTANA A TODO"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Aléjate de la prueba un momento y mira dónde vive de verdad esta habilidad. Cada escalera, cada acera helada, cada sendero con piedras sueltas es un examen de equilibrio al que nunca te apuntaste. Los atletas también lo saben: cambiar de dirección en cualquier deporte es simplemente caer de forma controlada, atrapado por tobillos que informan rápido. La gente que parece tener un don en los pies rara vez es la más fuerte de la sala. Es la mejor informada, paso a paso, por sensores que el resto de la sala nunca entrenó. Tus treinta segundos en una pierna son una ventana a todo eso, y por eso esta prueba tan humilde abre todo el canal.",
+   "section": "NERVIOS DEL TOBILLO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "LIGERO = CORRECCIONES MÁS PEQUEÑAS"
+    },
+    {
+     "asset": "ren_sprint.webp",
+     "at": 11,
+     "kind": "pip",
+     "label": "LOS TOBILLOS GANAN CARRERAS",
+     "pos": "br"
+    },
+    {
+     "at": 19,
+     "items": [
+      [
+       "CUERPO LIGERO",
+       80,
+       "cyan"
+      ],
+      [
+       "CUERPO PESADO",
+       45,
+       "red"
+      ]
+     ],
+     "kind": "bars",
+     "pos": "tr",
+     "title": "MISMOS NERVIOS, DISTINTA CARGA"
+    },
+    {
+     "at": 28,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "TU CUERPO ES UNA VENTAJA"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Ahora la parte que nadie le dice a los chicos delgados. En el equilibrio, ser ligero no es una debilidad. Es la física jugando a tu favor. Cada corrección que hace tu tobillo pelea contra el peso apilado encima de él. Menos peso sobre la articulación significa fuerzas menores, inclinaciones menores y correcciones que llegan a tiempo. Un levantador pesado con piernas enormes está conduciendo un camión. Tú conduces una bicicleta. Con el mismo entrenamiento de nervios, el cuerpo más ligero suele ganar esta prueba, y no por poco. Es un patrón que verás en todo este canal: las pruebas que ignoran el espejo recompensan el cuerpo que ya tienes. Tu trabajo no es convertirte en otra persona. Tu trabajo es conectar el cuerpo que tienes hasta que sus números avergüencen a los más grandes. También es la razón por la que tu edad de equilibrio y tu edad real pueden estar a décadas de distancia, a tu favor, si sigues pagándole al sistema sus dos minutos diarios.",
+   "section": "NERVIOS DEL TOBILLO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "check": 3,
+   "exercise": "EQUILIBRIO EN UNA PIERNA",
+   "music": "drive",
+   "narration": "Ahora lo construimos juntos. Un pie en el suelo, rodilla suave, vista al frente. Treinta segundos por lado, dos veces. Si bajas el pie, reinicias, no abandonas. Respira. Vamos.",
+   "rest": 10,
+   "rounds": 4,
+   "section": "LA LISTA DE SOLUCIONES",
+   "type": "timer",
+   "work": 30
+  },
+  {
+   "asset": "nerve_pathway_plate.webp",
+   "beats": [
+    {
+     "at": 5,
+     "kind": "mark",
+     "ok": false,
+     "pos": "tr",
+     "text": "RODILLA BLOQUEADA"
+    },
+    {
+     "at": 12,
+     "kind": "mark",
+     "ok": false,
+     "pos": "br",
+     "text": "AGARRARTE DE LA PARED"
+    },
+    {
+     "asset": "ren_balance_test.webp",
+     "at": 19,
+     "kind": "swap"
+    },
+    {
+     "at": 22,
+     "kind": "mark",
+     "ok": false,
+     "pos": "tr",
+     "text": "MIRARTE EL PIE"
+    },
+    {
+     "at": 29,
+     "kind": "mark",
+     "ok": false,
+     "pos": "br",
+     "text": "AGUANTAR LA RESPIRACIÓN"
+    },
+    {
+     "at": 36,
+     "kind": "mark",
+     "ok": false,
+     "pos": "tr",
+     "text": "SOLO PROBAR, NUNCA ENTRENAR"
+    },
+    {
+     "at": 41,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "2 MIN AL DÍA LO ARREGLAN"
+    }
+   ],
+   "check": 3,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Ahora, los cinco errores que destruyen los nervios de tu tobillo. Error uno: bloquear la rodilla recta. Una rodilla bloqueada apaga los sensores del tobillo y convierte el equilibrio en una pila de huesos. Mantenla suave. Error dos: agarrarte de la pared todo el tiempo. El apoyo enseña a tu cerebro a esperar el rescate en vez de corregir, así que usa un dedo como máximo, y luego ninguno. Error tres: mirarte el pie. Mirar hacia abajo dobla tu cuello, desplaza tu peso y le da al cerebro la imagen equivocada. Ojos en un punto fijo al frente. Error cuatro: aguantar la respiración. Aguantar el aire tensa todo y sacude el cuerpo. Respirar despacio mantiene las correcciones suaves. Error cinco, el grande: solo probar, nunca entrenar. Una prueba al mes no cambia nada. Dos minutos al día reconectan la vía. Evita estos cinco y tu número no tendrá otro camino que subir. Una nota práctica más. Entrena en suelo duro, cerca de una pared que puedas tocar pero no agarrar. Descalzo es mejor, porque la planta del pie también es un sensor, y los zapatos gruesos y acolchados lo apagan como guantes en un pianista.",
+   "section": "LA LISTA DE SOLUCIONES",
+   "type": "art"
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "stat",
+     "label": "LUEGO REPETIMOS LA PRUEBA",
+     "pos": "br",
+     "text": "30 DÍAS"
+    },
+    {
+     "at": 10,
+     "kind": "fact",
+     "lines": [
+      "Menos de 15: dormidos, no rotos.",
+      "Más de 30: conectados."
+     ],
+     "pos": "tr",
+     "title": "TU VEREDICTO"
+    },
+    {
+     "at": 18,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "COMENTA TU NÚMERO"
+    },
+    {
+     "at": 25,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "MISMO PIE. MISMO SUELO."
+    }
+   ],
+   "check": 3,
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Volvamos a tu número. Menos de quince segundos: los nervios de tu tobillo no están rotos, están sin entrenar. La vía está ahí, solo está dormida, y la lista de soluciones que acabas de oír es el despertador. De quince a treinta: el sistema está despertando, y unas semanas de práctica diaria suelen empujarte sobre la línea. De treinta a sesenta: estás conectado. Tu tobillo informa rápido y tu cerebro confía en él. Más de sesenta, sobre todo con los ojos cerrados cerca de diez, estás en territorio raro. Escribe tu número en los comentarios. Solo el número. Luego repite la prueba en treinta días, mismo pie, mismo suelo, mismas reglas, y mira lo que los nervios entrenados le hacen a un cronómetro. Publícalo en pareja cuando repitas: número viejo, número nuevo. Esas parejas son la prueba de que este sistema funciona.",
+   "section": "LA LISTA DE SOLUCIONES",
+   "type": "art"
+  },
+  {
+   "asset": "nerve_pathway_plate.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "2 MIN AL DÍA"
+    },
+    {
+     "at": 4,
+     "kind": "stat",
+     "label": "COMENTA TU NÚMERO",
+     "pos": "tl",
+     "text": "PRUEBA DE EQUILIBRIO"
+    },
+    {
+     "at": 7,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "REPITE EN 30 DÍAS"
+    },
+    {
+     "at": 9,
+     "kind": "chip",
+     "pos": "bl",
+     "text": "CONFÍA EN EL NÚMERO"
+    }
+   ],
+   "check": 3,
+   "music": "calm",
+   "narration": "Tu tarea es dos minutos al día, un pie cada vez, mientras hierve el agua o carga el juego. En treinta días repetiremos esta prueba, y tu cronómetro contará otra historia. Si quieres cada prueba que importa, suscríbete. Esto es {channel}. Entrena el cable.",
+   "section": "LA LISTA DE SOLUCIONES",
+   "type": "art"
+  }
+ ],
+ "tags": [
+  "prueba de equilibrio",
+  "equilibrio en una pierna",
+  "estabilidad de tobillo",
+  "propiocepción",
+  "entrenamiento de equilibrio",
+  "calistenia",
+  "fitness para chicos delgados"
+ ],
+ "thumb": {
+  "accent": "violet",
+  "asset": "ren_balance_test.webp",
+  "big": "30 SEG",
+  "hook": "5 ASESINOS DEL EQUILIBRIO"
+ },
+ "title": "Chicos delgados vs. chicos grandes: la prueba de equilibrio",
+ "v5": true
+}
