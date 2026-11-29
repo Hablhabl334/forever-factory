@@ -1,0 +1,487 @@
+{
+ "badge": "EP 4 - LA PRUEBA DE COLGADO MUERTO",
+ "category": "tests",
+ "checklist": [
+  "LA PRUEBA",
+  "EL NÚMERO",
+  "LOS CABLES",
+  "TU VEREDICTO"
+ ],
+ "description": "Agarra una barra y cuélgate hasta que tu agarre se rinda. Ese tiempo no va realmente de tus manos, va de los tendones que corren de tu antebrazo a tus dedos y de cuánta carga pueden sostener. Haz la prueba, descubre qué califica el cronómetro en realidad y aprende el protocolo de colgado que construye cables de agarre rápido.",
+ "hashtags": [
+  "colgado muerto",
+  "fuerza de agarre",
+  "prueba de colgado muerto",
+  "entrenamiento de antebrazo",
+  "entrenamiento de tendones",
+  "calistenia"
+ ],
+ "id": "004",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "CUALQUIER BARRA SIRVE"
+    },
+    {
+     "at": 7,
+     "kind": "chip",
+     "pos": "br",
+     "text": "TODO TU PESO CORPORAL"
+    },
+    {
+     "at": 12,
+     "kind": "stat",
+     "label": "ANÓTALO",
+     "pos": "tr",
+     "text": "TU TIEMPO"
+    },
+    {
+     "at": 19,
+     "kind": "fact",
+     "lines": [
+      "El cronómetro califica tendones,",
+      "no el tamaño de la mano."
+     ],
+     "pos": "br",
+     "title": "QUÉ CALIFICA EL CRONÓMETRO"
+    },
+    {
+     "at": 27,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "GUARDA TU NÚMERO"
+    }
+   ],
+   "check": 0,
+   "cycle": 3.0,
+   "music": "dark",
+   "narration": "Busca una barra. | Salta. | Agárrala fuerte. | Brazos rectos. | Pies fuera del suelo. | Pon en marcha tu cronómetro. | Ahora solo cuélgate. | Sin balancearte. | Sin doblar los codos. | Cuélgate hasta que | tu agarre se rinda. | Ese tiempo | es tu número. | ¿Lo tienes? | Recuérdalo. | Porque esta prueba | parece | una prueba de manos, | pero no lo es. | Tus dedos | casi no tienen | músculo dentro. | Los que trabajan de verdad | son los cables | que corren desde | tu antebrazo | hasta la punta de tus dedos. | Hoy el cronómetro | califica esos cables. | Y al final, | tu número | recibe su veredicto.",
+   "poses": [
+    "ren_hang_side_relaxed.webp",
+    "ren_hang_side_active.webp",
+    "ren_hang_side_tuck.webp"
+   ],
+   "section": "LA PRUEBA",
+   "type": "anim"
+  },
+  {
+   "beats": [
+    {
+     "at": 3,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "BRAZOS RECTOS. SIN BALANCEO."
+    },
+    {
+     "at": 9,
+     "kind": "stat",
+     "label": "TERRITORIO DE AGARRE DE ÉLITE",
+     "pos": "br",
+     "text": "90+ SEG"
+    },
+    {
+     "at": 15,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "SIN ENTRENAR = TIENE ARREGLO"
+    },
+    {
+     "at": 20,
+     "kind": "chip",
+     "pos": "br",
+     "text": "LOS CABLES SE ADAPTAN A LA CARGA"
+    }
+   ],
+   "big": "60 SEG",
+   "card": "bignum",
+   "check": 1,
+   "label": "LA LÍNEA ENTRE LO DÉBIL Y LO CONECTADO",
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Aquí está la línea. Sesenta segundos de colgado limpio es donde un agarre sin entrenar se convierte en uno entrenado. Menos de treinta segundos: tus tendones de agarre simplemente son nuevos ante la carga, y lo nuevo tiene arreglo. De treinta a sesenta, los cables están despertando y aprendiendo su trabajo. Más de noventa: tienes un agarre que la mayoría de los chicos grandes nunca construye, porque la mayoría de los chicos grandes nunca se cuelga. Nota la honestidad de esta prueba. A la barra no le importan tus mangas ni tu espejo. Hace una sola pregunta: ¿cuánto tiempo pueden cargarte tus cables? Tu número es la respuesta, y las respuestas se pueden entrenar.",
+   "section": "EL NÚMERO",
+   "sub": "menos de 30: cables sin entrenar - más de 90: agarre de élite",
+   "type": "card"
+  },
+  {
+   "asset": "ren_grip_closeup.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "DEDOS: CASI SIN MÚSCULO"
+    },
+    {
+     "asset": "ren_finger_hang.webp",
+     "at": 11,
+     "kind": "swap"
+    },
+    {
+     "at": 14,
+     "kind": "fact",
+     "lines": [
+      "El antebrazo tira del cable.",
+      "El cable cierra el dedo."
+     ],
+     "pos": "br",
+     "title": "LA CADENA"
+    },
+    {
+     "at": 22,
+     "kind": "stat",
+     "label": "TIRA DE CADA CABLE DE LOS DEDOS",
+     "pos": "br",
+     "text": "TU PESO"
+    },
+    {
+     "at": 30,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "ANTEBRAZO = EL MOTOR"
+    },
+    {
+     "at": 37,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "LOS CABLES SE ENGROSAN BAJO CARGA"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Mira la mano con honestidad. Tus dedos son casi puro hueso, piel y tendón. Apenas hay músculo en ellos para entrenar. Los músculos que cierran tu mano viven en tu antebrazo, y llegan a tus dedos a través de tendones largos, cables que se deslizan por la muñeca y se fijan en la punta de cada dedo. Cuando te cuelgas, todo tu peso corporal cuelga de esos cables. Y los cables responden a la carga como responde una cuerda: bajo tensión repetida, el cuerpo deposita más material. El tendón se vuelve más grueso, más rígido y mejor sosteniendo. Es biología lenta, los tendones se adaptan más despacio que los músculos, pero es biología confiable. También es la razón por la que apretar juguetes y grippers ligeros nunca construye un colgado real. El cable solo mejora cuando la carga es seria, y tu propio peso corporal es la carga más seria que un agarre puede recibir. Una cosa más que el colgado entrena en silencio: tus antebrazos aprenden a repartir el trabajo entre los flexores profundos de los dedos y los estabilizadores de la muñeca, así la carga se reparte por todo el sistema en vez de quemar un solo cable. Ese reparto es la razón por la que los que cuelgan con experiencia se ven relajados en tiempos que hacen temblar a los principiantes. La relajación aquí no es ausencia de esfuerzo. Es esfuerzo, perfectamente distribuido.",
+   "section": "LOS CABLES",
+   "type": "art"
+  },
+  {
+   "asset": "forearm_anatomy_plate.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "LA SALA DE MÁQUINAS DEL ANTEBRAZO"
+    },
+    {
+     "asset": "ren_grip_squeeze.webp",
+     "at": 11,
+     "kind": "swap"
+    },
+    {
+     "at": 15,
+     "items": [
+      [
+       "GRIPPERS LIGEROS",
+       20,
+       "red"
+      ],
+      [
+       "COLGADOS CON TU PESO",
+       90,
+       "cyan"
+      ]
+     ],
+     "kind": "bars",
+     "pos": "br",
+     "title": "LO QUE SIENTE EL CABLE"
+    },
+    {
+     "at": 24,
+     "kind": "stat",
+     "label": "PARA QUE LOS CABLES SE ADAPTEN",
+     "pos": "tr",
+     "text": "CARGA DIARIA"
+    },
+    {
+     "at": 32,
+     "kind": "chip",
+     "pos": "br",
+     "text": "LOS HOMBROS TAMBIÉN SE CALMAN"
+    },
+    {
+     "at": 39,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "COLGARSE CONSTRUYE MÁS QUE AGARRE"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Hay más colgando de esta barra que el agarre. Un colgado muerto pone tus hombros en su posición más completa sobre la cabeza, cargando con suavidad los tendones y tejidos que la mayoría de los cuerpos de escritorio nunca estira ni fortalece. Enseña a tus omóplatos a mantenerse quietos bajo carga, que es la base de cada tirón que harás en tu vida. Y entrena algo invisible: la confianza de tu sistema nervioso. Los primeros colgados terminan pronto en parte porque tu cerebro entra en pánico y ordena soltar. Cuélgate a diario y el cerebro aprende que la posición es segura, dejando que los cables trabajen más cerca de su límite real. Por eso los principiantes suelen duplicar su tiempo de colgado en las primeras semanas. Los tendones no se transformaron de la noche a la mañana. La conexión dejó de rendirse temprano. Ambas partes siguen mejorando durante meses después de eso, lo que hace de este uno de los hábitos de mayor retorno de este canal. El agarre también tiene un truco famoso que vale la pena conocer: refleja la fuerza general del cuerpo mejor que casi cualquier otra medida única, por eso los investigadores lo usan como un marcador rápido de salud en grandes estudios de población. Nadie está del todo de acuerdo en por qué, pero un cuerpo que mantiene un agarre fuerte tiende a ser un cuerpo que todavía se carga a sí mismo en la vida diaria. Tu tiempo de colgado es una ventana aproximada a todo ese panorama.",
+   "section": "LOS CABLES",
+   "type": "art"
+  },
+  {
+   "asset": "ren_grip_squeeze.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "LA FUERZA MÁS USADA"
+    },
+    {
+     "at": 8,
+     "kind": "fact",
+     "lines": [
+      "Cargas, escaladas, herramientas, barandas.",
+      "Todo tendones del antebrazo."
+     ],
+     "pos": "br",
+     "title": "EL AGARRE DE CADA DÍA"
+    },
+    {
+     "asset": "ren_dead_hang.webp",
+     "at": 14,
+     "kind": "swap"
+    },
+    {
+     "at": 20,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "LA PRIMERA FUERZA QUE SE PIERDE CON LA EDAD"
+    },
+    {
+     "at": 26,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "ENTRENA LO QUE LA VIDA USA"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Saca esta prueba del gimnasio por un segundo. El agarre es la fuerza más usada en la vida diaria y la menos entrenada. Maletas, frascos, herramientas, cargar a un niño, sujetarse de una baranda en un tren en movimiento: todo eso son tendones del antebrazo haciendo un trabajo silencioso. También es la fuerza que la gente pierde primero al envejecer, porque la vida moderna sigue eliminando motivos para sostener algo pesado. El colgado muerto es el antídoto en su forma más pura: todo tu peso, tus dos manos, ninguna máquina entre tú y la verdad. Diez segundos honestos sumados a este número son diez segundos de capacidad sumados a cada carga, escalada y agarre de tu vida real.",
+   "section": "LOS CABLES",
+   "type": "art"
+  },
+  {
+   "asset": "ren_dead_hang.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "MENOS PESO, COLGADOS MÁS LARGOS"
+    },
+    {
+     "asset": "ren_hang_side_active.webp",
+     "at": 11,
+     "kind": "swap"
+    },
+    {
+     "at": 15,
+     "items": [
+      [
+       "CUERPO LIGERO",
+       90,
+       "cyan"
+      ],
+      [
+       "CUERPO PESADO",
+       40,
+       "red"
+      ]
+     ],
+     "kind": "bars",
+     "pos": "br",
+     "title": "TIEMPO DE COLGADO SEGÚN TU PESO"
+    },
+    {
+     "at": 24,
+     "kind": "stat",
+     "label": "MÁS ENTRENAMIENTO POR SEMANA",
+     "pos": "tr",
+     "text": "MÁS REPETICIONES"
+    },
+    {
+     "at": 31,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "SER DELGADO ES UNA VENTAJA AQUÍ"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Ahora la ventaja de ser delgado, y en esta prueba es enorme. Colgarse es un concurso de fuerza contra peso. Cada kilo que no cargas es carga que tus cables nunca sienten. Un chico pesado con manos fuertes pelea contra su propia masa en cada segundo del cronómetro. Tú peleas mucho menos, así que te cuelgas más tiempo, te recuperas más rápido y puedes entrenar la posición casi a diario sin destruirte. Más colgados de calidad por semana significa una adaptación más rápida de los tendones. Por eso los escaladores, gimnastas y peleadores rara vez son las personas más grandes de la sala: sus deportes califican la misma proporción que esta prueba. Tu cuerpo fue construido para este número. Lo único que falta es el entrenamiento, y esa parte está por completo bajo tu control. Así que el número de tu cronómetro hace doble trabajo: califica tus cables hoy y da una pista de la edad de entrenamiento de todo tu cuerpo.",
+   "section": "LOS CABLES",
+   "type": "art"
+  },
+  {
+   "asset": "ren_hang_side_relaxed.webp",
+   "check": 3,
+   "exercise": "COLGADO MUERTO",
+   "music": "drive",
+   "narration": "Ahora cuélgate conmigo. Treinta segundos. Brazos rectos, hombros quietos, respira lento. Esta es la posición exacta que construye los cables. Vamos.",
+   "rest": 30,
+   "rounds": 3,
+   "section": "TU VEREDICTO",
+   "type": "timer",
+   "work": 30
+  },
+  {
+   "asset": "ren_hang_side_active.webp",
+   "beats": [
+    {
+     "at": 5,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "CUÉLGATE CADA DÍA"
+    },
+    {
+     "at": 12,
+     "kind": "mark",
+     "ok": false,
+     "pos": "br",
+     "text": "UN COLGADO MÁXIMO POR SEMANA"
+    },
+    {
+     "asset": "ren_grip_closeup.webp",
+     "at": 19,
+     "kind": "swap"
+    },
+    {
+     "at": 22,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "PARA 10 SEG ANTES"
+    },
+    {
+     "at": 29,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "AÑADE COLGADOS ACTIVOS"
+    },
+    {
+     "at": 36,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "PRACTICA SEGUIDO, SIN FALLAR"
+    },
+    {
+     "at": 41,
+     "kind": "mark",
+     "ok": false,
+     "pos": "br",
+     "text": "MAGNESIO SÍ, GUANTES NO"
+    }
+   ],
+   "check": 3,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Aquí está el protocolo que mueve el número. Cuélgate poco, seguido. Varios colgados cortos repartidos en el día superan a un colgado heroico hasta el fallo, porque los tendones crecen de la carga total de calidad, no del sufrimiento. Para cada colgado unos diez segundos antes de que tu agarre falle, y tus antebrazos se mantienen frescos para repetirlo mañana. Llega a unos minutos de colgado total al día. Dos veces por semana, añade colgados activos: desde la posición de brazos rectos, baja tus omóplatos sin doblar los codos, mantén cinco segundos y suelta. Eso enseña a los hombros su trabajo para las dominadas de después. Nada de guantes, le roban la señal a tus manos. Magnesio si la barra resbala, nada más. Simple, diario, aburrido, y en treinta días tu primer número parecerá de otra persona. Una mejora práctica cuando sesenta segundos se sientan cómodos: cuélgate a veces de barras más gruesas o de toallas, y deja que una mano haga un poco más del trabajo desplazando tu peso hacia ella. Las asimetrías pequeñas, entrenadas con suavidad, son la forma en que los colgados a dos manos crecen hacia el mundo de una mano sin destrozarte los hombros.",
+   "section": "TU VEREDICTO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_dead_hang.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "stat",
+     "label": "LUEGO REPETIMOS LA PRUEBA",
+     "pos": "br",
+     "text": "30 DÍAS"
+    },
+    {
+     "at": 10,
+     "kind": "fact",
+     "lines": [
+      "Menos de 30: cables sin entrenar.",
+      "Más de 60: es tuyo."
+     ],
+     "pos": "tr",
+     "title": "TU VEREDICTO"
+    },
+    {
+     "at": 18,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "COMENTA TU NÚMERO"
+    },
+    {
+     "at": 25,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "SOLO LOS SEGUNDOS"
+    }
+   ],
+   "check": 3,
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Entonces, tu tiempo. Menos de treinta segundos: tus cables están sin entrenar, no débiles de forma permanente, y colgarse a diario suele mover este número rápido. De treinta a sesenta: los tendones se están adaptando y la conexión se está calmando. De sesenta a noventa: estás conectado, con un agarre que la mayoría de los miembros del gimnasio no puede igualar. Más de noventa: territorio de élite, el tipo de agarre que aparece en cada tirón, carga y escalada que hagas. Pon tus segundos en los comentarios. Solo el número. Repite la prueba en treinta días, misma barra, mismas reglas, y deja que el cronómetro califique los cables otra vez. Los números no mienten, y este está a punto de mejorar. Publícalos en pareja al repetir la prueba: segundos viejos, segundos nuevos. El progreso del agarre es lento, constante e increíblemente satisfactorio de ver en parejas.",
+   "section": "TU VEREDICTO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_grip_squeeze.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "POCO, SEGUIDO"
+    },
+    {
+     "at": 4,
+     "kind": "stat",
+     "label": "COMENTA TU NÚMERO",
+     "pos": "tl",
+     "text": "COLGADO MUERTO"
+    },
+    {
+     "at": 7,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "REPITE EN 30 DÍAS"
+    },
+    {
+     "at": 9,
+     "kind": "chip",
+     "pos": "bl",
+     "text": "CONFÍA EN EL NÚMERO"
+    }
+   ],
+   "check": 3,
+   "music": "calm",
+   "narration": "Cuélgate un poco cada día, para antes del fallo y deja que los cables hagan su trabajo lento y confiable. En treinta días nos colgamos otra vez y comparamos cronómetros. Suscríbete para las pruebas que califican lo que de verdad importa. Esto es {channel}. Entrena el cable.",
+   "section": "TU VEREDICTO",
+   "type": "art"
+  }
+ ],
+ "tags": [
+  "colgado muerto",
+  "fuerza de agarre",
+  "beneficios del colgado muerto",
+  "tendones del antebrazo",
+  "cómo colgarse más tiempo",
+  "calistenia",
+  "fitness para chicos delgados"
+ ],
+ "thumb": {
+  "accent": "cyan",
+  "asset": "ren_dead_hang.webp",
+  "big": "60 SEG",
+  "hook": "¿CUÁNTO TIEMPO?"
+ },
+ "title": "Por qué los chicos delgados aguantan más tiempo colgados que los grandes",
+ "v5": true
+}
