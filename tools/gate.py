@@ -23,11 +23,24 @@ Grid-hole logic (Oct 8 lesson):
   that could claim it must fire BEFORE 18:00, and the 20h window made
   every pre-evening slot SKIP. The channel published 3 shorts that day
   instead of 4 and nothing in the machine even noticed. So the gate
-  now ALSO looks at the grid itself: a publish slot (short 00/06/12/18
-  or long 20:00 Cairo) that is still in the future, still unbooked,
+  now ALSO looks at the grid itself: a publish slot (phase 1: the
+  single long at 15:00 Cairo; no short slots) that is still in the future, still unbooked,
   and falls BEFORE the next 22:00 Cairo cycle point is a HOLE — the
   evening cycle can only book slots after itself, so no future run
   will ever claim it. RUN now and heal it.
+
+  GRID SYNCED 2026-11-28 for La Prueba de Fuerza phase 1 (see
+  GO-LIVE.md): channel.yaml now carries short_slots [] and
+  long_slots ["15:00"] — the frozen copy below matches. NOTE: the
+  phase-1 Spanish engine (engine/strength_main.py) publishes
+  immediately at production time (no publishAt), but since the
+  2026-11-29 ledger fix it DOES stamp this file's state
+  (data/state.json) after every successful publish — booking
+  today's + tomorrow's 15:00 slot and stamping last_run_ts via
+  engine/src/factory_ledger.py, in this file's exact format — so
+  the hole/window logic below works as designed and repeat
+  triggers SKIP. Phase 1 still runs on a single daily cron slot
+  with the watchdog disabled (GO-LIVE.md).
 
   * A human workflow_dispatch (gated=false) always RUNS (force).
   * RUN if a grid hole exists before the next cycle point.
@@ -69,8 +82,8 @@ def _load_state() -> dict:
 # Keep in sync with channel.yaml `schedule` (the gate job runs before
 # pip install, so it cannot read YAML — the values are frozen here).
 GRID_TZ = ZoneInfo("Africa/Cairo")
-GRID_SHORT = ("00:00", "06:00", "12:00", "18:00")
-GRID_LONG = ("20:00",)
+GRID_SHORT = ()             # phase 1: no Shorts (channel.yaml short_slots [])
+GRID_LONG = ("15:00",)      # phase 1: one long, 15:00 Cairo (channel.yaml)
 CYCLE_HOUR = 22             # the primary evening cycle starts 22:00 Cairo
 BOOKABLE_MARGIN = 40        # minutes: render time before an upload lands
 
