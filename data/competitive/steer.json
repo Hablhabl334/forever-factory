@@ -1,33 +1,33 @@
 {
- "week": "2026-11-23",
- "generated": "2026-11-23T16:06:22.764971+00:00",
+ "week": "2026-11-29",
+ "generated": "2026-11-29T20:36:10.419117+00:00",
  "hot_formulas": [
   {
    "name": "PLAIN",
-   "videos": 9,
-   "example": "Why Some People Love Anime or Fictional Characters"
+   "videos": 10,
+   "example": "Interview with a Diagnosed Psychopath & Narcissist (feat. Kanika Batra)"
   },
   {
-   "name": "HOW_TO",
+   "name": "VS_COMPARISON",
    "videos": 1,
-   "example": "Billy Corgan demonstrates how to intellectualize creepy behavior"
+   "example": "Dating: Then vs. Now \u2013 Did We Lose Romance?"
   }
  ],
  "hot_themes": [
+  "dating",
   "love",
   "unspoken",
   "rules",
-  "dating",
   "someone",
-  "some",
-  "people",
-  "anime"
+  "interview",
+  "diagnosed",
+  "psychopath"
  ],
  "recommended_angles": [
-  "Love \u2014 the plain angle (winning formula x hottest theme this week)",
-  "What nobody tells you about love",
-  "7 signs of love everyone misses"
+  "Dating \u2014 the plain angle (winning formula x hottest theme this week)",
+  "What nobody tells you about dating",
+  "7 signs of dating everyone misses"
  ],
- "niche_velocity": 16277.6,
- "our_velocity": 3.0
+ "niche_velocity": 15645.3,
+ "our_velocity": 1.9
 }
