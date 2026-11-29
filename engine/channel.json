@@ -1,0 +1,8 @@
+{"_note": "Single source of truth for the Spanish channel identity. Scripts in bank-es/ use the token {channel}; strength_main.py substitutes this name at render time. Spanish twin of The Strength Test (@TheStrengthTest) — the About/description state this openly in both directions (reused-content ownership signal).",
+ "base_hashtags": ["#calistenia", "#entrenamientoconpesocorporal", "#entrenamientoencasa"],
+ "base_tags": ["calistenia", "entrenamiento con peso corporal", "entrenamiento en casa", "prueba de fuerza"],
+ "character": "Ren",
+ "disclaimer": "Contenido educativo, no es consejo médico. Detente si algo te duele y consulta a un profesional si el dolor persiste.",
+ "handle": "@LaPruebaDeFuerza",
+ "name": "La Prueba de Fuerza",
+ "tagline": "No confíes en el espejo. Confía en el número."}
