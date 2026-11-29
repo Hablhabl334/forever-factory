@@ -1,0 +1,486 @@
+{
+ "badge": "EP 5 - LA PRUEBA DE FONDOS",
+ "category": "tests",
+ "checklist": [
+  "LA PRUEBA",
+  "EL NÚMERO",
+  "CABLES DEL HOMBRO",
+  "TU VEREDICTO"
+ ],
+ "description": "Dos sillas y tu peso corporal: ¿cuántos fondos limpios puedes hacer? Ese número califica en silencio los tendones que cruzan tu hombro, los cables de los que cuelga tu fuerza de empuje. Haz la prueba, descubre qué limita tus repeticiones antes que tus músculos y consigue el protocolo que construye hombros a prueba de fondos.",
+ "hashtags": [
+  "prueba de fondos",
+  "fondos en paralelas",
+  "tendones del hombro",
+  "fondos con tu peso",
+  "tendón del tríceps",
+  "calistenia"
+ ],
+ "id": "005",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "DOS SILLAS O BARRAS"
+    },
+    {
+     "at": 7,
+     "kind": "chip",
+     "pos": "br",
+     "text": "EMPUJE CON TODO TU PESO"
+    },
+    {
+     "at": 12,
+     "kind": "stat",
+     "label": "ANÓTALO",
+     "pos": "tr",
+     "text": "TUS REPETICIONES"
+    },
+    {
+     "at": 19,
+     "kind": "fact",
+     "lines": [
+      "Tus hombros califican esta prueba.",
+      "Los músculos solo hacen el trabajo."
+     ],
+     "pos": "br",
+     "title": "QUÉ CALIFICA EL NÚMERO"
+    },
+    {
+     "at": 27,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "GUARDA TU NÚMERO"
+    }
+   ],
+   "check": 0,
+   "cycle": 2.4,
+   "music": "dark",
+   "narration": "Prepara dos barras. | O dos sillas firmes. | Agárralas. | Levántate. | Brazos rectos. | Ahora baja lento | hasta que tus hombros | pasen por debajo | de tus codos. | Empuja hacia arriba. | Esa es una. | Cuenta repeticiones limpias | hasta que tu forma se rompa. | Sin rebotes. | Sin medias repeticiones. | Esa cuenta | es tu número. | ¿Lo tienes? | Recuérdalo. | Porque el fondo | parece | un ejercicio de pecho, | pero tus músculos | no son | la parte que limita. | Los cables | que cruzan tu hombro | deciden qué tan profundo | puedes bajar, | con qué frecuencia, | y con qué seguridad. | Hoy reciben su nota.",
+   "poses": [
+    "ren_dip_top.webp",
+    "ren_dip_bottom.webp"
+   ],
+   "section": "LA PRUEBA",
+   "type": "anim"
+  },
+  {
+   "beats": [
+    {
+     "at": 3,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "SOLO REPETICIONES LIMPIAS"
+    },
+    {
+     "at": 9,
+     "kind": "stat",
+     "label": "HOMBROS A PRUEBA DE FONDOS",
+     "pos": "br",
+     "text": "20+ REPS"
+    },
+    {
+     "at": 15,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "NÚMERO BAJO = CAMINO CLARO"
+    },
+    {
+     "at": 20,
+     "kind": "chip",
+     "pos": "br",
+     "text": "PROFUNDIDAD QUE CONTROLAS"
+    }
+   ],
+   "big": "12 REPS",
+   "card": "bignum",
+   "check": 1,
+   "label": "LA LÍNEA ENTRE LO FRÁGIL Y LO CONECTADO",
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Aquí está la línea. Doce fondos limpios, profundidad completa que puedas controlar, sin rebotar abajo. Menos de cinco: tus tendones del hombro son nuevos ante esta carga y tu fuerza de empuje está construida sobre arena. De cinco a once, los cables se están adaptando y las repeticiones son reales. Más de veinte: tienes hombros que pueden empujar tu peso todo el día. La profundidad importa más que la cuenta, por cierto. Un fondo superficial califica tu ego. Un fondo controlado hasta la altura del codo califica los tendones que de verdad protegen tu hombro. Sea cual sea tu número, es un dato honesto, y de los datos honestos es de donde entrenamos.",
+   "section": "EL NÚMERO",
+   "sub": "menos de 5: cables frágiles - más de 20: hombros a prueba de fondos",
+   "type": "card"
+  },
+  {
+   "asset": "shoulder_anatomy_plate.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "UNA INTERSECCIÓN CONCURRIDA"
+    },
+    {
+     "asset": "ren_dip_bottom.webp",
+     "at": 11,
+     "kind": "swap"
+    },
+    {
+     "at": 14,
+     "kind": "fact",
+     "lines": [
+      "Cuatro tendones del manguito dirigen la bola.",
+      "Cada fondo los carga a todos."
+     ],
+     "pos": "br",
+     "title": "EL CRUCE DEL HOMBRO"
+    },
+    {
+     "at": 22,
+     "kind": "stat",
+     "label": "DE TU PESO SOBRE LOS CABLES",
+     "pos": "br",
+     "text": "CUERPO COMPLETO"
+    },
+    {
+     "at": 30,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "PROFUNDIDAD = CARGA AL TENDÓN"
+    },
+    {
+     "at": 37,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "LA PROFUNDIDAD CONTROLADA LOS CONSTRUYE"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Mira el hombro como un ingeniero. Es la articulación más móvil que tienes, una bola equilibrada sobre una cavidad poco profunda, y esa libertad tiene un precio: la bola se mantiene en su sitio casi por completo gracias a los tendones. Cuatro tendones del manguito rotador la dirigen desde atrás mientras los grandes tendones del pecho y el tríceps dan la potencia al frente. Cada fondo les pide a todos trabajar a la vez, bajo todo tu peso corporal, en el ángulo más profundo que el empuje alcanza. Baja demasiado profundo demasiado rápido y los cables del frente reciben un estiramiento para el que no están listos. Por eso los fondos tienen mala fama en manos descuidadas. Pero entrenada poco a poco, esa misma carga es la maestra: el tejido del tendón se engrosa, el manguito se fortalece y la articulación se vuelve estable justo donde antes se sentía frágil. Una regla por encima de todas: un dolor de hombro agudo, como un pellizco, es una señal de alto. Si persiste, haz que un profesional lo revise antes de volver a hacer fondos. Hay un segundo trabajo que esos tendones del manguito hacen durante el fondo y del que nadie habla: mantienen centrada la bola de tu hombro mientras los músculos grandes tiran de ella en distintas direcciones. Cuando el manguito está débil, la bola se desvía, los tejidos se pellizcan y empujar empieza a sentirse áspero. Cuando el manguito está entrenado, el mismo fondo se siente suave y extrañamente seguro. Suave no es un lujo. Suave es la sensación de una articulación bien dirigida bajo carga.",
+   "section": "CABLES DEL HOMBRO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_dip_bottom.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "EL FONDO ES LA PRUEBA"
+    },
+    {
+     "asset": "shoulder_anatomy_plate.webp",
+     "at": 11,
+     "kind": "swap"
+    },
+    {
+     "at": 15,
+     "items": [
+      [
+       "REPETICIONES CON REBOTE",
+       25,
+       "red"
+      ],
+      [
+       "BAJADAS DE 3 SEGUNDOS",
+       90,
+       "cyan"
+      ]
+     ],
+     "kind": "bars",
+     "pos": "br",
+     "title": "LO QUE SIENTE EL TENDÓN"
+    },
+    {
+     "at": 24,
+     "kind": "stat",
+     "label": "BAJAR CONSTRUYE EL CABLE",
+     "pos": "tr",
+     "text": "MÁS LENTO"
+    },
+    {
+     "at": 32,
+     "kind": "chip",
+     "pos": "br",
+     "text": "EL EMPUJE ES EL PREMIO"
+    },
+    {
+     "at": 39,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "GÁNATE TU PROFUNDIDAD"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Aquí está la parte del fondo que de verdad te construye: la bajada. Cuando desciendes lento, los tendones del pecho y el tríceps se alargan bajo carga, y ese estiramiento lento bajo tensión es una de las señales más fuertes a las que responde el tejido del tendón. Rebota desde abajo y te saltas la señal y apuestas la articulación en su lugar. Por eso dos personas pueden hacer las mismas doce repeticiones y obtener hombros completamente distintos. Una empujó. La otra entrenó. Gánate tu profundidad por etapas: primero domina la posición de arriba, luego bajadas parciales, luego repeticiones completas y controladas. Cada etapa le da a los cables semanas para remodelarse antes de que la carga crezca. Los tendones se remodelan más lento que los músculos, así que el fondo recompensa al paciente y castiga al apresurado. Esa paciencia es una habilidad, y hoy forma parte de tu nota. La profundidad merece una palabra honesta más. La profundidad correcta para ti es la posición más profunda a la que puedes bajar lento, con los hombros lejos de las orejas y cero pellizco. Para algunos cuerpos es la altura del codo. Para otros es un poco menos, por ahora. La anatomía varía, y la prueba lo respeta: califica el control a tu profundidad honesta, no una fotografía del cuerpo de otra persona.",
+   "section": "CABLES DEL HOMBRO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_dip_top.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "POR QUÉ FONDOS, NO SOLO FLEXIONES"
+    },
+    {
+     "at": 8,
+     "kind": "fact",
+     "lines": [
+      "Las flexiones califican el medio.",
+      "Los fondos califican el extremo profundo."
+     ],
+     "pos": "br",
+     "title": "EL EXTREMO PROFUNDO"
+    },
+    {
+     "asset": "ren_dip_bottom.webp",
+     "at": 14,
+     "kind": "swap"
+    },
+    {
+     "at": 20,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "LOS GIMNASTAS EMPIEZAN AQUÍ"
+    },
+    {
+     "at": 25,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "DOMINA AMBOS EXTREMOS"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Una pregunta justa: ¿por qué probar los fondos si las flexiones ya califican el empuje? Porque el fondo hace una pregunta que la flexión no puede. Lleva el hombro a su ángulo cargado más profundo, el fondo del empuje, donde el tendón del pecho está totalmente estirado y el manguito debe dirigir con más fuerza. Las flexiones califican el medio del rango. Los fondos califican su extremo peligroso. Un cuerpo que domina ambos extremos domina todo el empuje. Por eso los gimnastas, que viven del apoyo con brazos rectos y flexionados, tratan los fondos como una base y no como un accesorio. Tu número de hoy es un informe sobre el extremo del rango que la mayoría de la gente nunca visita, y mucho menos entrena.",
+   "section": "CABLES DEL HOMBRO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_dip_top.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "MENOS PESO POR REPETICIÓN"
+    },
+    {
+     "asset": "ren_dip_bottom.webp",
+     "at": 11,
+     "kind": "swap"
+    },
+    {
+     "at": 15,
+     "items": [
+      [
+       "CUERPO LIGERO",
+       85,
+       "cyan"
+      ],
+      [
+       "CUERPO PESADO",
+       45,
+       "red"
+      ]
+     ],
+     "kind": "bars",
+     "pos": "br",
+     "title": "REPETICIONES LIMPIAS POR SERIE"
+    },
+    {
+     "at": 24,
+     "kind": "stat",
+     "label": "MÁS PRÁCTICA, MENOS DAÑO",
+     "pos": "tr",
+     "text": "REPETICIONES DIARIAS"
+    },
+    {
+     "at": 31,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "HECHO PARA ESTA PRUEBA"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Tu ventaja, como siempre, es aritmética. Un fondo levanta todo tu cuerpo, así que un cuerpo más ligero significa que cada repetición es una factura más pequeña para los cables del hombro. Los chicos pesados pagan más por repetición, se fatigan antes y su forma se descompone mientras los tendones siguen cargados, que es exactamente cuando los hombros se lesionan. Tú puedes practicar más seguido, con repeticiones más limpias, y recuperarte más rápido entre sesiones. El volumen de buena práctica es como se construyen los tendones, y tu cuerpo te da ese volumen gratis. Muchos de los más fuertes en press de banca no pueden hacer doce fondos honestos. Sus músculos son grandes y sus cables del hombro no están probados. Esta prueba no califica el músculo. Califica la conexión y los cables, y ahí tu cuerpo no va detrás en absoluto. Perseguir la profundidad de otro es como se lesionan los hombros. Dominar la tuya es como se construyen.",
+   "section": "CABLES DEL HOMBRO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_dip_top.webp",
+   "check": 3,
+   "exercise": "FONDOS",
+   "music": "drive",
+   "narration": "Entrena conmigo. Cuarenta segundos de fondos limpios, bajadas lentas, control total. Descansa, repite. Si las repeticiones mueren, mantén la posición de arriba. Vamos.",
+   "rest": 30,
+   "rounds": 4,
+   "section": "TU VEREDICTO",
+   "type": "timer",
+   "work": 40
+  },
+  {
+   "asset": "ren_dip_bottom.webp",
+   "beats": [
+    {
+     "at": 5,
+     "kind": "mark",
+     "ok": false,
+     "pos": "tr",
+     "text": "REBOTAR ABAJO"
+    },
+    {
+     "at": 12,
+     "kind": "mark",
+     "ok": false,
+     "pos": "br",
+     "text": "MEDIAS REPETICIONES"
+    },
+    {
+     "asset": "shoulder_anatomy_plate.webp",
+     "at": 19,
+     "kind": "swap"
+    },
+    {
+     "at": 22,
+     "kind": "mark",
+     "ok": false,
+     "pos": "tr",
+     "text": "ENCOGERTE HASTA LAS OREJAS"
+    },
+    {
+     "at": 29,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "BAJADAS DE 3 SEGUNDOS"
+    },
+    {
+     "at": 36,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "AGUANTES ARRIBA EN DÍAS LIBRES"
+    },
+    {
+     "at": 41,
+     "kind": "chip",
+     "pos": "br",
+     "text": "3 SESIONES POR SEMANA"
+    }
+   ],
+   "check": 3,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "El protocolo es simple y estricto. Tres sesiones por semana, nunca hasta el fallo. El error uno es rebotar desde abajo: se salta la señal de construcción y golpea el frente del hombro. El error dos son las medias repeticiones que nunca llegan a la altura del codo: no califican nada y construyen menos. El error tres es encogerte hasta las orejas al cansarte, lo que vuelca el trabajo en tu cuello y lo quita de los cables que lo necesitan. En su lugar: baja en tres segundos lentos, empuja fuerte, para dos repeticiones antes del fallo. En los días libres, solo mantén la posición de arriba por tiempo. Ese aguante isométrico silencioso es comida para el tendón. Añade una repetición por semana cuando puedas, y deja que la profundidad venga a ti durante el mes, nunca la persigas en un día. Si las sillas son tu equipo, pruébalas como un ingeniero: siéntate fuerte, empuja hacia abajo, muévelas. El fondo perdona muchas cosas, pero que el mueble falle no es una de ellas. Las barras paralelas, la esquina de una encimera de cocina o dos sillas pesadas que no puedan deslizarse son el estándar por una razón.",
+   "section": "TU VEREDICTO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_dip_top.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "stat",
+     "label": "LUEGO REPETIMOS LA PRUEBA",
+     "pos": "br",
+     "text": "30 DÍAS"
+    },
+    {
+     "at": 10,
+     "kind": "fact",
+     "lines": [
+      "Menos de 5: los cables son nuevos.",
+      "Más de 12: empuje conectado."
+     ],
+     "pos": "tr",
+     "title": "TU VEREDICTO"
+    },
+    {
+     "at": 18,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "COMENTA TU NÚMERO"
+    },
+    {
+     "at": 25,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "SOLO REPETICIONES LIMPIAS"
+    }
+   ],
+   "check": 3,
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Entonces, tu número. Menos de cinco: tus cables del hombro son principiantes, y eso es una noticia útil, porque el camino desde aquí es corto y claro. De cinco a once: los tendones se están adaptando, y las bajadas lentas te llevarán sobre la línea. De doce a diecinueve: estás conectado, empujando tu peso con hombros que lo soportan. Veinte y más allá: tu base de empuje es más fuerte que la de la mayoría de los levantadores del doble de tu tamaño. Comenta tu número, solo las repeticiones. Repite la prueba en treinta días, mismo equipo, mismas reglas de profundidad. Si la cuenta sube y la profundidad se siente más segura, tus cables están haciendo exactamente lo que hacen los cables cuando los entrenas bien. Publica la pareja al repetir la prueba: repeticiones viejas, repeticiones nuevas, mismas reglas de profundidad. El progreso de hombro que puedes contar es progreso de hombro en el que puedes confiar.",
+   "section": "TU VEREDICTO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_dip_bottom.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "BAJA LENTO PARA CONSTRUIR"
+    },
+    {
+     "at": 4,
+     "kind": "stat",
+     "label": "COMENTA TU NÚMERO",
+     "pos": "tl",
+     "text": "PRUEBA DE FONDOS"
+    },
+    {
+     "at": 7,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "REPITE EN 30 DÍAS"
+    },
+    {
+     "at": 9,
+     "kind": "chip",
+     "pos": "bl",
+     "text": "CONFÍA EN EL NÚMERO"
+    }
+   ],
+   "check": 3,
+   "music": "calm",
+   "narration": "Bajadas lentas, repeticiones limpias, profundidad ganada semana a semana. Ese es todo el secreto, y en treinta días tu cuenta lo mostrará. Suscríbete para más pruebas que califican los cables, no el disfraz. Esto es {channel}. Entrena el cable.",
+   "section": "TU VEREDICTO",
+   "type": "art"
+  }
+ ],
+ "tags": [
+  "prueba de fondos",
+  "cuántos fondos",
+  "fondos en paralelas",
+  "fuerza de los tendones del hombro",
+  "empuje con tu peso",
+  "calistenia",
+  "fitness para chicos delgados"
+ ],
+ "thumb": {
+  "accent": "gold",
+  "asset": "ren_dip_top.webp",
+  "big": "12 REPS",
+  "hook": "CABLES DEL HOMBRO"
+ },
+ "title": "Los grandes fallan en los fondos (es puro tendón del hombro)",
+ "v5": true
+}
