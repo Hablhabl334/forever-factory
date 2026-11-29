@@ -1,0 +1,471 @@
+{
+ "badge": "EP 3 - NERVIOS SOBRE MÚSCULO",
+ "category": "tests",
+ "checklist": [
+  "LA PRUEBA",
+  "EL NÚMERO",
+  "LOS SENSORES OCULTOS",
+  "TU VEREDICTO"
+ ],
+ "description": "Puedes hacer sentadillas pesadas y aun así doblarte en cinco segundos sobre una pierna. El equilibrio no lo limita el músculo, lo limitan los sensores que le dicen a tu cerebro dónde está tu tobillo. Haz la prueba, conoce el sistema de sensores oculto, y aprende por qué un esguince puede arruinarlo en silencio, y cómo el entrenamiento lo recupera.",
+ "hashtags": [
+  "nervios del tobillo",
+  "propiocepción",
+  "prueba de equilibrio",
+  "prevención de esguinces de tobillo",
+  "entrenamiento de nervios",
+  "calistenia"
+ ],
+ "id": "003",
+ "scenes": [
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "SIN EQUIPO"
+    },
+    {
+     "at": 8,
+     "kind": "chip",
+     "pos": "br",
+     "text": "UN PIE. UN CRONÓMETRO."
+    },
+    {
+     "at": 14,
+     "kind": "stat",
+     "label": "ANÓTALO",
+     "pos": "tr",
+     "text": "TU TIEMPO"
+    },
+    {
+     "at": 22,
+     "kind": "fact",
+     "lines": [
+      "Piernas fuertes fallan esta prueba.",
+      "Los sensores débiles son la razón."
+     ],
+     "pos": "br",
+     "title": "NO ES UNA PRUEBA DE MÚSCULO"
+    },
+    {
+     "at": 30,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "CONOCE TUS SENSORES"
+    }
+   ],
+   "check": 0,
+   "music": "dark",
+   "narration": "Ponte de pie. | Un pie en el suelo. | Un pie flotando. | Rodilla suave. | Vista al frente. | Cronómetro en marcha. | Aguanta | todo lo que puedas | sin bajar el pie. | Sin pared. | Sin saltos. | Un intento honesto. | Ese es tu número. | Ahora viene | la parte extraña. | Chicos con piernas enormes | fallan esta prueba | en cinco segundos. | Chicos con piernas delgadas | a veces aguantan | un minuto entero. | Si el equilibrio | fuera cuestión de músculo, | eso sería | imposible. | No es | cuestión de músculo. | Es cuestión de | los sensores ocultos | dentro de tu tobillo, | y hoy | los tuyos reciben nota.",
+   "section": "LA PRUEBA",
+   "type": "art"
+  },
+  {
+   "beats": [
+    {
+     "at": 3,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "OJOS ABIERTOS. SIN TOCAR."
+    },
+    {
+     "at": 9,
+     "kind": "stat",
+     "label": "CONTROL DE ÉLITE",
+     "pos": "br",
+     "text": "60+ SEG"
+    },
+    {
+     "at": 15,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "LOS SENSORES SE ENTRENAN"
+    },
+    {
+     "at": 20,
+     "kind": "chip",
+     "pos": "br",
+     "text": "EL TAMAÑO NO LO PREDICE"
+    }
+   ],
+   "big": "30 SEG",
+   "card": "bignum",
+   "check": 1,
+   "label": "LA LÍNEA ENTRE LO INESTABLE Y LO CONECTADO",
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "La línea es treinta segundos: una pierna, ojos abiertos, sin tocar nada, sin saltos. Por debajo de quince segundos, los sensores de tu tobillo están sin entrenar, se vean como se vean tus piernas. De quince a treinta, informan, pero despacio. Por encima de sesenta, tu tobillo envía información tan limpia que el equilibrio deja de sentirse como esfuerzo. Fíjate en lo que la línea no mide. Ni tu sentadilla. Ni el tamaño de tu pantorrilla. Ni tu peso. Mide la velocidad y la calidad de la información que fluye de una articulación pequeña a tu cerebro. Es un sistema completamente distinto del que entrena el gimnasio, y es el sistema del que trata este episodio.",
+   "section": "EL NÚMERO",
+   "sub": "menos de 15: sensores sin entrenar - más de 60: control de élite",
+   "type": "card"
+  },
+  {
+   "asset": "nerve_pathway_plate.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "TRES TIPOS DE SENSORES"
+    },
+    {
+     "at": 11,
+     "kind": "fact",
+     "lines": [
+      "Estiramiento, presión, posición.",
+      "Reportados cientos de veces por segundo."
+     ],
+     "pos": "br",
+     "title": "EL EQUIPO DE SENSORES"
+    },
+    {
+     "asset": "ren_balance_test.webp",
+     "at": 19,
+     "kind": "swap"
+    },
+    {
+     "at": 27,
+     "kind": "stat",
+     "label": "DEL TOBILLO AL CEREBRO Y DE VUELTA",
+     "pos": "br",
+     "text": "1 LOOP"
+    },
+    {
+     "at": 35,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "DATOS MALOS = MAL EQUILIBRIO"
+    },
+    {
+     "at": 41,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "LA INFORMACIÓN ES FUERZA"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Conoce al equipo. Tu tobillo está envuelto en tres tipos de sensores. Unos miden el estiramiento en los músculos y tendones. Otros miden la presión a través de la planta y la articulación. Otros miden el ángulo exacto del propio tobillo. Juntos construyen un mapa en vivo de dónde está tu pie y qué está haciendo, actualizado constantemente, sin un solo pensamiento consciente tuyo. Tu cerebro confía en ese mapa por completo. Cuando caminas sobre terreno irregular en la oscuridad, caminas sobre datos de sensores, no sobre la vista. Ahora la idea clave: los músculos solo pueden actuar sobre la información que reciben. Una pantorrilla potente con un mapa borroso corregirá en la dirección equivocada, o demasiado tarde, o con demasiada fuerza. Una pantorrilla modesta con un mapa nítido corrige pronto y con suavidad, y se ve estable sin esfuerzo. El equilibrio es un problema de información antes de ser un problema de fuerza. Por eso aquí los nervios importan más que el músculo. Un dato más sobre este equipo: los sensores también protegen tus articulaciones cuando no estás pensando en el equilibrio en absoluto. Cada aterrizaje, corte y tropiezo de tu vida lo negocia este mismo sistema de información en segundo plano. Entrenarlo en una prueba tranquila es como actualizar el software con el que funciona todo tu cuerpo.",
+   "section": "LOS SENSORES OCULTOS",
+   "type": "art"
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "EL CICLO DEL ESGUINCE"
+    },
+    {
+     "at": 11,
+     "items": [
+      [
+       "SENSORES FINOS",
+       85,
+       "cyan"
+      ],
+      [
+       "TRAS UN ESGUINCE",
+       35,
+       "red"
+      ]
+     ],
+     "kind": "bars",
+     "pos": "br",
+     "title": "CALIDAD DE LOS SENSORES"
+    },
+    {
+     "asset": "nerve_pathway_plate.webp",
+     "at": 19,
+     "kind": "swap"
+    },
+    {
+     "at": 27,
+     "kind": "stat",
+     "label": "ENTRENAMIENTO DE EQUILIBRIO TRAS ESGUINCES",
+     "pos": "tr",
+     "text": "REHAB"
+    },
+    {
+     "at": 35,
+     "kind": "mark",
+     "ok": false,
+     "pos": "br",
+     "text": "UN TOBILLO DÉBIL ES UN TOBILLO SORDO"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Esta es también la historia oculta detrás del tobillo que no deja de torcerse. Cuando te doblas un tobillo, no solo desgarras tejido. Dañas sensores. La articulación se cura, la hinchazón baja, pero el mapa vuelve borroso. Ahora el tobillo informa tarde, la próxima torcedura se vuelve más probable, y cada esguince empeora los sensores. Los médicos llaman al resultado inestabilidad crónica, y por eso el entrenamiento de equilibrio es rehabilitación estándar tras los esguinces de tobillo: no para fortalecer el tobillo, sino para volver a enseñarle a escuchar. Si tienes un tobillo que siempre cede, este episodio probablemente habla de ti. La buena noticia es que los sensores se reentrenan a cualquier edad con exactamente el tipo de práctica que usa este canal: inclinaciones pequeñas, correcciones lentas, minutos diarios. Pero si un tobillo sigue doliendo o inestable, haz que lo revise un profesional. Los sensores los podemos entrenar. El daño necesita un diagnóstico. Los investigadores del entrenamiento de equilibrio siempre llegan a la misma sorpresa: las mejoras se transfieren. Entrena el control en una pierna y la gente no solo se mantiene mejor de pie; aterriza más suave, se tuerce menos y reporta menos problemas de tobillo en sus deportes. El mapa lo comparten todos tus movimientos, así que afinarlo en un sitio lo afina casi en todas partes.",
+   "section": "LOS SENSORES OCULTOS",
+   "type": "art"
+  },
+  {
+   "asset": "nerve_pathway_plate.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "CUANDO LOS SISTEMAS DISCUTEN"
+    },
+    {
+     "at": 9,
+     "kind": "fact",
+     "lines": [
+      "Los ojos adivinan. Los oídos adivinan.",
+      "El tobillo lo sabe."
+     ],
+     "pos": "br",
+     "title": "EL DESEMPATE"
+    },
+    {
+     "asset": "ren_balance_test.webp",
+     "at": 15,
+     "kind": "swap"
+    },
+    {
+     "at": 21,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "LOS RESFRIADOS ARRUINAN EL EQUILIBRIO"
+    },
+    {
+     "at": 27,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "UN TOBILLO FINO TERMINA LAS DISCUSIONES"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "El equilibrio tiene otros dos colaboradores que vale la pena conocer, porque explican tus días de prueba más extraños. Tu oído interno detecta el movimiento y la inclinación de la cabeza, y por eso girar la cabeza hace más difícil mantenerse, y un resfriado puede arruinar tu equilibrio en silencio. Tus ojos te anclan al horizonte, y por eso una multitud en movimiento o un tren que pasa puede tirarte de lado. En un buen día los tres sistemas están de acuerdo y te sientes sólido. En un mal día discuten, y te sientes borracho sobre suelo plano. Los sensores del tobillo son el desempate, porque solo ellos informan lo que el suelo está haciendo de verdad. Cuando están finos, las discusiones terminan rápido. Cuando están apagados, cada desacuerdo se convierte en un tambaleo.",
+   "section": "LOS SENSORES OCULTOS",
+   "type": "art"
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "MENOS MASA, SEÑAL MÁS LIMPIA"
+    },
+    {
+     "asset": "ren_sprint.webp",
+     "at": 11,
+     "kind": "pip",
+     "label": "SENSORES A TODA VELOCIDAD",
+     "pos": "br"
+    },
+    {
+     "at": 19,
+     "items": [
+      [
+       "CUERPO LIGERO",
+       80,
+       "cyan"
+      ],
+      [
+       "CUERPO PESADO",
+       45,
+       "red"
+      ]
+     ],
+     "kind": "bars",
+     "pos": "tr",
+     "title": "SEÑAL CONTRA CARGA"
+    },
+    {
+     "at": 28,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "TU VENTAJA ES REAL"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Ahora tu ventaja, porque la hay. Los sensores informan la inclinación, pero la corrección todavía tiene que mover tu cuerpo. Cuanto más ligero el cuerpo, más pequeña la corrección, y más vale una señal fina. Los levantadores grandes suelen llevar tobillos entrenados para fuerza en línea recta, no para información. Sus mapas pueden ser sorprendentemente borrosos para su tamaño, porque nada en el levantamiento pesado con dos piernas le pide al tobillo que informe algo interesante. Tu cuerpo más ligero, entrenado con trabajo en una pierna, construye el mapa más nítido por kilo de todo el gimnasio. Ser delgado nunca fue el problema. Un sistema de sensores sin entrenar sí lo era, y a diferencia de tu cuerpo, eso tiene arreglo completo. Esa transferencia es la razón por la que este episodio no trata en realidad de estar quieto de pie. Trata de mejorar el único sistema de información por el que tendrá que viajar toda la demás fuerza que construyas.",
+   "section": "LOS SENSORES OCULTOS",
+   "type": "art"
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "check": 3,
+   "exercise": "EQUILIBRIO EN UNA PIERNA",
+   "music": "drive",
+   "narration": "Siente cómo trabajan los sensores. Un pie en el suelo, rodilla suave. Deja que el tobillo haga sus correcciones diminutas y simplemente nótalas. Treinta segundos por lado, dos veces. Vamos.",
+   "rest": 10,
+   "rounds": 4,
+   "section": "TU VEREDICTO",
+   "type": "timer",
+   "work": 30
+  },
+  {
+   "asset": "nerve_pathway_plate.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "GIROS DE CABEZA"
+    },
+    {
+     "at": 11,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "ALCANCES LENTOS"
+    },
+    {
+     "asset": "ren_balance_test.webp",
+     "at": 17,
+     "kind": "swap"
+    },
+    {
+     "at": 20,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "OJOS CERRADOS: RÁFAGAS DE 3 SEG"
+    },
+    {
+     "at": 26,
+     "kind": "mark",
+     "ok": false,
+     "pos": "br",
+     "text": "SOLO LEVANTAMIENTO PESADO"
+    },
+    {
+     "at": 33,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "UNA PIERNA, CADA DÍA"
+    },
+    {
+     "at": 38,
+     "kind": "chip",
+     "pos": "br",
+     "text": "AFINA EL MAPA"
+    }
+   ],
+   "check": 3,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Afinar el mapa toma minutos, no equipo. Cada día, ponte en una pierna y dale trabajo a los sensores: giros lentos de cabeza, alcances suaves con el brazo libre, cambios de peso diminutos que atrapas pronto. Cuando treinta segundos se sientan fáciles, añade ráfagas de tres segundos con los ojos cerrados, abriéndolos antes de caer, para que el tobillo aprenda a trabajar sin que la visión haga el trabajo. Dos veces por semana, las elevaciones de pantorrilla en una pierna enseñan a los músculos a responder a las señales más finas con fuerza real. Lo que no afina el mapa: más levantamiento pesado con dos piernas. Construye el motor e ignora el tablero. Entrena ambos, pero sabe qué sistema califica esta prueba. Dos minutos al día bastan para empezar, y los primeros cambios suelen aparecer en pocas semanas. Una precaución para el plan. Entrena los dos lados, siempre, y júzgate por el tobillo peor. Al cuerpo le encanta dejar que el lado bueno haga la demostración mientras el lado débil, el que de verdad se torcerá en un sendero oscuro, sigue borroso y sin probar.",
+   "section": "TU VEREDICTO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "stat",
+     "label": "LUEGO REPETIMOS LA PRUEBA",
+     "pos": "br",
+     "text": "30 DÍAS"
+    },
+    {
+     "at": 10,
+     "kind": "fact",
+     "lines": [
+      "Menos de 15: mapa borroso.",
+      "Más de 30: sensores finos."
+     ],
+     "pos": "tr",
+     "title": "TU VEREDICTO"
+    },
+    {
+     "at": 18,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "COMENTA TU NÚMERO"
+    },
+    {
+     "at": 25,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "LA INFORMACIÓN ES FUERZA"
+    }
+   ],
+   "check": 3,
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Entonces, tu número. Menos de quince segundos: tu mapa está borroso, y ninguna cantidad de tamaño de pierna iba a arreglar eso. Ahora sabes qué lo hará. De quince a treinta: los sensores informan, pero la imagen es suave en los bordes. Las correcciones diarias lo afinan rápido. De treinta a sesenta: tu tobillo le habla a tu cerebro como un buen compañero, pronto y claro. Más de sesenta: flujo de información de élite, del tipo que mantiene a los atletas en pie en el caos. Comenta tu número, solo el número, y repite la prueba en treinta días. Mismo pie, mismo suelo. Si el número salta, sabrás que nunca fue cuestión de músculo. Fue cuestión de conexión. Publica los dos tobillos al repetir si puedes: izquierdo y derecho. El número menor es tu nota verdadera, y verlo subir es el gráfico más satisfactorio de este canal.",
+   "section": "TU VEREDICTO",
+   "type": "art"
+  },
+  {
+   "asset": "nerve_pathway_plate.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "AFINA EL MAPA"
+    },
+    {
+     "at": 4,
+     "kind": "stat",
+     "label": "COMENTA TU NÚMERO",
+     "pos": "tl",
+     "text": "PRUEBA DE EQUILIBRIO"
+    },
+    {
+     "at": 7,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "REPITE EN 30 DÍAS"
+    },
+    {
+     "at": 9,
+     "kind": "chip",
+     "pos": "bl",
+     "text": "CONFÍA EN EL NÚMERO"
+    }
+   ],
+   "check": 3,
+   "music": "calm",
+   "narration": "Dos minutos al día de tambaleo honesto superan una hora de estar quieto. Afina los sensores, y el cronómetro lo demostrará en treinta días. Suscríbete para las pruebas que miden los sistemas que nadie entrena. Esto es {channel}. Entrena el cable.",
+   "section": "TU VEREDICTO",
+   "type": "art"
+  }
+ ],
+ "tags": [
+  "nervios del tobillo",
+  "propiocepción",
+  "prueba de equilibrio",
+  "estabilidad de tobillo",
+  "inestabilidad crónica de tobillo",
+  "calistenia",
+  "fitness para chicos delgados"
+ ],
+ "thumb": {
+  "accent": "violet",
+  "asset": "ren_balance_test.webp",
+  "big": "30 SEG",
+  "hook": "NERVIOS, NO MÚSCULO"
+ },
+ "title": "Por qué los chicos delgados vencen a los grandes en equilibrio",
+ "v5": true
+}
