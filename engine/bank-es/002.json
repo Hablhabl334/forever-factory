@@ -1,0 +1,472 @@
+{
+ "badge": "EP 2 - EQUILIBRIO, BIEN HECHO",
+ "category": "tests",
+ "checklist": [
+  "LA PRUEBA",
+  "EL NÚMERO",
+  "NERVIOS DEL TOBILLO",
+  "LA FORMA CORRECTA"
+ ],
+ "description": "La mayoría entrena el equilibrio completamente al revés: se queda quieta como una estatua y se pregunta por qué nada mejora. Los nervios de tu tobillo no aprenden de estar quieto, aprenden de corregir. Haz la prueba, descubre lo que los nervios necesitan de verdad, y entrena el equilibrio como tu sistema nervioso lo entiende.",
+ "hashtags": [
+  "entrenamiento de equilibrio",
+  "nervios del tobillo",
+  "propiocepción",
+  "equilibrio en una pierna",
+  "entrenamiento de nervios",
+  "calistenia"
+ ],
+ "id": "002",
+ "scenes": [
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "LA MISMA PRUEBA DE SIEMPRE"
+    },
+    {
+     "at": 8,
+     "kind": "chip",
+     "pos": "br",
+     "text": "UN PIE. UN CRONÓMETRO."
+    },
+    {
+     "at": 15,
+     "kind": "stat",
+     "label": "ANÓTALO",
+     "pos": "tr",
+     "text": "TU TIEMPO"
+    },
+    {
+     "at": 23,
+     "kind": "fact",
+     "lines": [
+      "El entrenamiento habitual está al revés.",
+      "Hoy le damos la vuelta."
+     ],
+     "pos": "br",
+     "title": "LO ENTRENAS MAL"
+    },
+    {
+     "at": 31,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "HOY, PRIMERO LOS NERVIOS"
+    }
+   ],
+   "check": 0,
+   "music": "dark",
+   "narration": "Ya conoces el ritual. | Ponte de pie. | Un pie en el suelo, | un pie flotando. | Rodilla suave. | Vista al frente. | Cronómetro en marcha. | Aguanta | todo lo que puedas | sin bajar el pie. | Sin pared. | Sin saltos. | Un intento limpio. | Ese número | es tu punto de partida. | Ahora, sé honesto. | Si entrenas el equilibrio, | probablemente | te quedas como una estatua | y esperas. | Así es exactamente | como le enseñaron | a casi todo el mundo. | Y está | casi completamente mal. | Los nervios de tu tobillo | no aprenden | de estar quietos. | Aprenden | de corregir. | Hoy obtienes | el número, | la maquinaria, | y la forma correcta | de entrenarla.",
+   "section": "LA PRUEBA",
+   "type": "art"
+  },
+  {
+   "beats": [
+    {
+     "at": 3,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "OJOS ABIERTOS. SIN TOCAR."
+    },
+    {
+     "at": 9,
+     "kind": "stat",
+     "label": "CONTROL DE ÉLITE",
+     "pos": "br",
+     "text": "60+ SEG"
+    },
+    {
+     "at": 15,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "UN NÚMERO ENTRENABLE"
+    },
+    {
+     "at": 20,
+     "kind": "chip",
+     "pos": "br",
+     "text": "SEMANAS, NO MESES"
+    }
+   ],
+   "big": "30 SEG",
+   "card": "bignum",
+   "check": 1,
+   "label": "LA LÍNEA ENTRE LO INESTABLE Y LO CONECTADO",
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Aquí está la línea otra vez, porque importa. Treinta segundos, una pierna, ojos abiertos, sin tocar nada. Por debajo de quince segundos, los nervios del tobillo no están entrenados, y eso es un problema de entrenamiento, no de talento. De quince a treinta, el sistema funciona pero corrige tarde. Por encima de sesenta, tus tobillos informan más rápido de lo que la mayoría necesitará jamás. La parte hermosa: este es uno de los números que un chico delgado puede mover más rápido, porque los nervios se afinan en semanas cuando los entrenas como realmente aprenden. Estar quieto no es esa forma.",
+   "section": "EL NÚMERO",
+   "sub": "menos de 15: tobillos sin entrenar - más de 60: control de élite",
+   "type": "card"
+  },
+  {
+   "asset": "nerve_pathway_plate.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "PRIMERO LOS SENSORES, DESPUÉS EL MÚSCULO"
+    },
+    {
+     "at": 11,
+     "kind": "fact",
+     "lines": [
+      "Las correcciones son la lección.",
+      "La quietud no enseña nada."
+     ],
+     "pos": "br",
+     "title": "CÓMO APRENDEN LOS NERVIOS"
+    },
+    {
+     "asset": "ren_balance_test.webp",
+     "at": 19,
+     "kind": "swap"
+    },
+    {
+     "at": 27,
+     "kind": "stat",
+     "label": "CORRECCIONES POR MINUTO DE TAMBALEO",
+     "pos": "br",
+     "text": "100s"
+    },
+    {
+     "at": 35,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "EL TAMBALEO ES EL ENTRENAMIENTO"
+    },
+    {
+     "at": 41,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "ALIMENTA LOS SENSORES"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Entiende lo que los nervios de tu tobillo hacen de verdad. Los sensores en la articulación y en los músculos que la rodean informan tu posición constantemente. Cuando te inclinas, disparan. Tu cerebro lee la señal y ordena una corrección: un apretón en la pantorrilla, un ajuste en el pie, un empujón en la cadera. Ese bucle, del sensor al cerebro y al músculo, es la habilidad. Ahora piensa en el entrenamiento estatua. Si te quedas perfectamente quieto, el bucle casi no dispara nada. Sin inclinación, sin señal, sin corrección, sin lección. Estás practicando lo único que tu cuerpo ya sabe. El entrenamiento de equilibrio de verdad le da al bucle problemas que resolver: inclinaciones pequeñas, alcances lentos, giros de cabeza, cambios de peso. Cada problema resuelto engrosa la vía un poco. El tambaleo no es un fracaso. El tambaleo es el entrenamiento en sí, el momento exacto en que el nervio aprende su trabajo. Hay una capa más en el bucle. El cerebro no solo reacciona al tobillo; predice. Con la práctica construye un modelo de tu cuerpo y precarga las correcciones que espera necesitar, y por eso el equilibrio entrenado empieza a verse tranquilo. Predecir es más rápido que reaccionar, y la predicción solo se construye con miles de problemas pequeños resueltos, nunca estando quieto.",
+   "section": "NERVIOS DEL TOBILLO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "EL PROBLEMA ESTATUA"
+    },
+    {
+     "at": 11,
+     "items": [
+      [
+       "ESTAR QUIETO",
+       15,
+       "red"
+      ],
+      [
+       "CORRECCIONES PEQUEÑAS",
+       90,
+       "cyan"
+      ]
+     ],
+     "kind": "bars",
+     "pos": "br",
+     "title": "SEÑALES NERVIOSAS DISPARADAS"
+    },
+    {
+     "asset": "nerve_pathway_plate.webp",
+     "at": 19,
+     "kind": "swap"
+    },
+    {
+     "at": 27,
+     "kind": "stat",
+     "label": "DEL EQUILIBRIO ES VELOCIDAD DE SEÑAL",
+     "pos": "tr",
+     "text": "90%"
+    },
+    {
+     "at": 34,
+     "kind": "mark",
+     "ok": false,
+     "pos": "br",
+     "text": "MÁS DIFÍCIL NO ES MEJOR"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "También por eso las progresiones habituales salen mal. La gente hace el equilibrio más difícil quitando información: ojos cerrados el primer día, de pie sobre una almohada, sobre una tabla de equilibrio. Más difícil, sí. Mejor, no. Cuando el cerebro pierde por completo la señal del suelo, deja de entrenar el tobillo y empieza a sobrevivir con las caderas y los brazos. Te vuelves mejor agitando los brazos, no equilibrándote. El orden correcto es el contrario. Mantén limpia la señal del suelo y añade retos pequeños que el tobillo sí pueda resolver: gira la cabeza despacio, extiende un brazo, levanta un objeto ligero, cierra los ojos tres segundos cada vez. Cada uno es una pregunta que los sensores pueden responder. Responde suficientes preguntas y la vía se vuelve rápida. Las vías rápidas son lo que el cronómetro mide. Fíjate en lo que esto significa para el día de la prueba. Una sola prueba tras una semana de estatua no te dice casi nada, porque la vía nunca recibió alimento. Prueba tras una semana de correcciones y el número se mueve, no porque te hiciste más fuerte, sino porque el modelo en tu cerebro por fin tiene datos que vale la pena predecir.",
+   "section": "NERVIOS DEL TOBILLO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "LA FORMA DE LAS 4 SEMANAS"
+    },
+    {
+     "at": 8,
+     "kind": "fact",
+     "lines": [
+      "Torpe, más calmado, salto, aburrido.",
+      "Aburrido significa conectado."
+     ],
+     "pos": "br",
+     "title": "SEMANA A SEMANA"
+    },
+    {
+     "asset": "nerve_pathway_plate.webp",
+     "at": 14,
+     "kind": "swap"
+    },
+    {
+     "at": 20,
+     "kind": "stat",
+     "label": "UN SALTO COMÚN EN LA SEMANA 3",
+     "pos": "tr",
+     "text": "+50%"
+    },
+    {
+     "at": 26,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "ABURRIDO ES LA META"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "Así se ve un mes de entrenamiento hecho bien, semana a semana. La primera semana se siente torpe: las correcciones llegan tarde, el pie cae al suelo, y dos minutos se sienten largos. En la segunda, los giros de cabeza dejan de dar miedo, porque el bucle ya los resolvió unos cientos de veces. La tercera semana es donde el número de la prueba salta, a veces a la mitad más, cuando la predicción toma el relevo de la reacción. La cuarta se siente extrañamente aburrida, y aburrido es el sonido de un sistema conectado: el tobillo maneja en silencio lo que antes ocupaba toda tu atención. Nada de esto requiere talento. Requiere repeticiones del problema correcto, que es toda la filosofía de este canal en una sola habilidad pequeña.",
+   "section": "NERVIOS DEL TOBILLO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "MENOS MASA QUE CORREGIR"
+    },
+    {
+     "asset": "ren_sprint.webp",
+     "at": 11,
+     "kind": "pip",
+     "label": "HECHO PARA PIES RÁPIDOS",
+     "pos": "br"
+    },
+    {
+     "at": 19,
+     "items": [
+      [
+       "CUERPO LIGERO",
+       85,
+       "cyan"
+      ],
+      [
+       "CUERPO PESADO",
+       50,
+       "red"
+      ]
+     ],
+     "kind": "bars",
+     "pos": "tr",
+     "title": "VELOCIDAD DE CORRECCIÓN"
+    },
+    {
+     "at": 28,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "ENTRENA TU VENTAJA"
+    }
+   ],
+   "check": 2,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Y aquí está tu ventaja otra vez. Las correcciones son una carrera contra tu propio peso. La inclinación empieza, los sensores disparan, y los músculos tienen que mover la masa que haya sobre el tobillo antes de que la inclinación gane. Un cuerpo más ligero le da al bucle ventaja en cada repetición. Los chicos pesados también pueden construir un gran equilibrio, pero pagan un impuesto en cada corrección que tú simplemente no pagas. Este canal existe por pruebas como esta: números honestos donde el cuerpo delgado no va detrás, está hecho para el trabajo. Entrena los nervios de la forma correcta y este se convierte en uno de tus números de exhibición, el que hace que los más grandes pregunten cómo lo hiciste. Y la predicción tiene un efecto secundario hermoso: libera tu atención. Los principiantes gastan todo su enfoque en no caerse. Los equilibrados conectados conversan, miran alrededor y respiran mientras el bucle funciona solo en segundo plano.",
+   "section": "NERVIOS DEL TOBILLO",
+   "type": "art"
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "check": 3,
+   "exercise": "CORRECCIONES DE EQUILIBRIO",
+   "music": "drive",
+   "narration": "Entrénalo conmigo. Un pie en el suelo. Extiende un brazo despacio, vuelve, extiende hacia el otro lado. Inclinaciones pequeñas, correcciones constantes. Treinta segundos por lado. Vamos.",
+   "rest": 10,
+   "rounds": 4,
+   "section": "LA FORMA CORRECTA",
+   "type": "timer",
+   "work": 30
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "mark",
+     "ok": false,
+     "pos": "tr",
+     "text": "HACER LA ESTATUA"
+    },
+    {
+     "at": 11,
+     "kind": "mark",
+     "ok": false,
+     "pos": "br",
+     "text": "OJOS CERRADOS, DÍA UNO"
+    },
+    {
+     "asset": "nerve_pathway_plate.webp",
+     "at": 18,
+     "kind": "swap"
+    },
+    {
+     "at": 20,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "GIROS DE CABEZA"
+    },
+    {
+     "at": 27,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "ALCANCES LENTOS"
+    },
+    {
+     "at": 34,
+     "kind": "mark",
+     "ok": true,
+     "pos": "tr",
+     "text": "UN DEDO, LUEGO NINGUNO"
+    },
+    {
+     "at": 39,
+     "kind": "chip",
+     "pos": "br",
+     "text": "2 MIN AL DÍA"
+    }
+   ],
+   "check": 3,
+   "lead_pause": 1.2,
+   "music": "dark",
+   "narration": "Aquí está la forma correcta, como una semana simple. Deja de hacer estatuas y deja las heroicidades con ojos cerrados el primer día. En su lugar, entrena correcciones. Día a día: ponte en una pierna y gira la cabeza despacio a izquierda y derecha. Extiende un brazo hacia adelante, luego hacia el lado, manteniéndote alto. Desplaza tu peso en círculos pequeños y atrápate pronto. Si necesitas apoyo, un dedo en la pared, y menos dedos cada pocos días. Dos minutos al día bastan, repartidos como quieras. Elevaciones de pantorrilla en una pierna dos veces por semana hacen las correcciones más fuertes una vez que las señales son rápidas. Ese es todo el sistema: primero la señal, después la fuerza, la dificultad al final. En treinta días, la prueba te dirá si funcionó, y no será sutil. Un detalle final para tu semana: termina cada mini sesión con diez segundos lentos en tu lado más débil, aunque el plan diga otra cosa. El tobillo más débil es donde nacen las caídas, y aprende más rápido precisamente porque empieza más atrás.",
+   "section": "LA FORMA CORRECTA",
+   "type": "art"
+  },
+  {
+   "asset": "ren_balance_test.webp",
+   "beats": [
+    {
+     "at": 4,
+     "kind": "stat",
+     "label": "LUEGO REPETIMOS LA PRUEBA",
+     "pos": "br",
+     "text": "30 DÍAS"
+    },
+    {
+     "at": 10,
+     "kind": "fact",
+     "lines": [
+      "Menos de 15: entrena correcciones.",
+      "Más de 30: conectado."
+     ],
+     "pos": "tr",
+     "title": "TU VEREDICTO"
+    },
+    {
+     "at": 18,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "COMENTA TU NÚMERO"
+    },
+    {
+     "at": 25,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "SEÑAL. LUEGO FUERZA."
+    }
+   ],
+   "check": 3,
+   "lead_pause": 1.2,
+   "music": "calm",
+   "narration": "De vuelta a tu número. Menos de quince: tus sensores están dormidos y el entrenamiento estatua nunca iba a despertarlos. Las correcciones sí. De quince a treinta: el bucle funciona, solo es lento, y los retos diarios pequeños son exactamente la medicina. De treinta a sesenta: estás conectado, y la prueba con ojos cerrados es tu próxima montaña. Más de sesenta: tus tobillos son un activo que la mayoría de los atletas nunca construye. Pon tu número en los comentarios, solo el número, y repite la prueba en treinta días tras entrenar de la forma correcta. Mismo pie, mismo suelo, mismas reglas. La diferencia entre los dos números es toda la lección de este video. Publica la pareja al repetir: número viejo y número nuevo juntos. El espacio entre ellos es la foto de progreso más honesta que tomarás jamás.",
+   "section": "LA FORMA CORRECTA",
+   "type": "art"
+  },
+  {
+   "asset": "nerve_pathway_plate.webp",
+   "beats": [
+    {
+     "at": 2,
+     "kind": "chip",
+     "pos": "tr",
+     "text": "CORRECCIONES, NO ESTATUAS"
+    },
+    {
+     "at": 4,
+     "kind": "stat",
+     "label": "COMENTA TU NÚMERO",
+     "pos": "tl",
+     "text": "PRUEBA DE EQUILIBRIO"
+    },
+    {
+     "at": 7,
+     "kind": "mark",
+     "ok": true,
+     "pos": "br",
+     "text": "REPITE EN 30 DÍAS"
+    },
+    {
+     "at": 9,
+     "kind": "chip",
+     "pos": "bl",
+     "text": "CONFÍA EN EL NÚMERO"
+    }
+   ],
+   "check": 3,
+   "music": "calm",
+   "narration": "Dos minutos al día. Giros de cabeza, alcances, inclinaciones pequeñas, atrapadas tempranas. Esa es la tarea, y en treinta días tu cronómetro te mostrará un sistema nervioso que aprendió. Suscríbete si quieres las pruebas que recompensan la conexión por encima del tamaño. Esto es {channel}. Entrena el cable.",
+   "section": "LA FORMA CORRECTA",
+   "type": "art"
+  }
+ ],
+ "tags": [
+  "entrenamiento de equilibrio",
+  "nervios del tobillo",
+  "entrenamiento de propiocepción",
+  "equilibrio en una pierna",
+  "cómo mejorar el equilibrio",
+  "calistenia",
+  "fitness para chicos delgados"
+ ],
+ "thumb": {
+  "accent": "violet",
+  "asset": "ren_balance_test.webp",
+  "big": "30 SEG",
+  "hook": "ENTRENA LOS NERVIOS"
+ },
+ "title": "Los grandes fallan la prueba de equilibrio (es puro nervio)",
+ "v5": true
+}
