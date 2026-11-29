@@ -2,22 +2,35 @@ name: daily-factory
 
 on:
   schedule:
-    # The cycle runs at 22:00 Cairo (19:00 UTC), two hours before the
-    # first Short of the day goes public at midnight Cairo. The external
-    # pinger fires at 19:00 UTC; these GitHub slots are the backup ring
-    # around it, plus morning-after recovery slots (a fully-missed
-    # evening still catches the day's later slots). The gate job makes
-    # every extra fire cost ~15 seconds and ZERO quota: the first
-    # successful trigger produces, the rest SKIP instantly.
-    - cron: "11 19 * * *"   # 22:11 Cairo — backup for the pinger
-    - cron: "23 19 * * *"
-    - cron: "41 19 * * *"
-    - cron: "13 20 * * *"
-    - cron: "19 21 * * *"   # 00:19 Cairo — grid already rolling
-    - cron: "31 22 * * *"   # 01:31 Cairo — last same-evening chance
-    - cron: "37 23 * * *"
-    - cron: "23 5 * * *"    # 08:23 Cairo — morning-after recovery
-    - cron: "29 12 * * *"   # 15:29 Cairo — midday recovery
+    # ═══ GO-LIVE WIRING 2026-11-28 — La Prueba de Fuerza, PHASE 1 ═══
+    # Production is now the Spanish engine (engine/strength_main.py).
+    # It uploads each episode PRIVATE with a booked publishAt —
+    # engine/src/compute_publish_at.py, PUBLISH_MODE=next-day
+    # (LOCKED, same as the English channel): publishAt is always
+    # TOMORROW's 13:00 UTC = 15:00 Africa/Cairo. The pipeline runs
+    # a day ahead; YouTube auto-publishes at 15:00 Cairo. (Corrected
+    # 2026-11-29 — an earlier draft of this comment wrongly said the
+    # engine "publishes immediately"; it never did: upload.py always
+    # set publishAt, its helper module was simply missing and is now
+    # restored.) The single production slot fires at 10:11 UTC =
+    # 13:11 Cairo (12:11 during DST) — render + upload takes
+    # roughly 1-1.5h on a fresh runner, comfortably ahead of the
+    # next-day slot it books.
+    #
+    # WHY ONLY ONE SLOT: the love pipeline's safety net was the gate
+    # reading data/state.json (last_run stamp + booked slots). The
+    # phase-1 engine keeps its own ledger (engine/state.json) — and
+    # since the 2026-11-29 ledger fix it also stamps
+    # data/state.json after every successful publish
+    # (engine/src/factory_ledger.py: today's + tomorrow's 15:00 slot
+    # booked, last_run_ts stamped), so the gate now SKIPs repeat
+    # triggers the way it did for the love pipeline — the
+    # cron-job.org pinger is harmless again and no longer needs
+    # pausing. ONE slot + watchdog DISABLED are kept anyway: they
+    # are cheap discipline, and the gate's stamp lands only after a
+    # publish, so a single production slot remains the cleanest
+    # shape for phase 1. See GO-LIVE.md for the full checklist.
+    - cron: "11 10 * * *"   # 13:11 Cairo — the day's single production slot
   workflow_dispatch:
     inputs:
       dry_run:
@@ -157,26 +170,39 @@ jobs:
           # 7.2.8 pin went dark on 2026-10-13 and cost the channel two
           # robotic days; see requirements.txt for the full story).
           pip install -r requirements.txt
+          # Spanish engine deps on top (kokoro-onnx/edge-tts overlap
+          # the pinned root set; soundfile + espeakng-loader are
+          # engine-only). Unpinned by design in engine/requirements.txt
+          # — the engine was proof-rendered against current versions.
+          pip install -r engine/requirements.txt
 
-      - name: Run the factory
+      - name: Run the Spanish engine
         env:
+          PUBLISH_MODE: 'next-day'   # LOCKED, mirrors the English workflow: publishAt = tomorrow's 13:00 UTC (15:00 Cairo)
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          # the muse (LLM writing layer): absent secret -> dormant,
-          # the machine runs exactly as it did before. Never required.
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          # NO LLM layer: the Spanish engine is code-only by law
+          # (the love pipeline's OPENROUTER muse is NOT wired here).
         run: |
           set -o pipefail   # a python failure must fail the workflow (and fire the alert), not be swallowed by tee
-          DRY=""
-          if [ "${{ inputs.dry_run }}" = "true" ]; then DRY="--dry-run"; fi
-          MODE=""
-          if [ "${{ inputs.backfill_only }}" = "true" ]; then MODE="--backfill-thumbs"; fi
-          if [ "${{ inputs.rename_only }}" = "true" ]; then MODE="--rename-only"; fi
-          python main.py $DRY $MODE 2>&1 | tee factory.log
-          # a deferred day must be visible in the run summary too
-          if grep -q 'uploads deferred' factory.log; then
-            echo "::warning::this cycle deferred its uploads (quota) — see factory.log"
+          # backfill_only / rename_only were love-pipeline modes
+          # (thumbnail backfill, #epN renumbering). The Spanish engine
+          # has no equivalent — treat them as explicit no-ops so an
+          # operator ticking one can never trigger a surprise episode.
+          if [ "${{ inputs.backfill_only }}" = "true" ] || [ "${{ inputs.rename_only }}" = "true" ]; then
+            echo "backfill/rename modes do not exist in the Spanish engine (phase 1) — nothing produced." | tee factory.log
+            exit 0
+          fi
+          # strength_main.py's contract: it uploads ONLY if the three
+          # YT secrets are present in env. A workflow dry_run therefore
+          # runs it with the secrets scrubbed — render + plan, no upload.
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            echo "DRY RUN: secrets scrubbed — the engine renders but cannot upload"
+            env -u YT_CLIENT_ID -u YT_CLIENT_SECRET -u YT_REFRESH_TOKEN \
+              python engine/strength_main.py 2>&1 | tee factory.log
+          else
+            python engine/strength_main.py 2>&1 | tee factory.log
           fi
 
       - name: Commit the factory memory
@@ -190,6 +216,10 @@ jobs:
           # missing pathspec must never abort the whole staging.)
           git add data/state.json factory.log 2>/dev/null || true
           git add data/state.json.bak 2>/dev/null || true
+          # The Spanish engine's own ledger (done_scripts/published):
+          # if this is not committed back, the next run cannot see
+          # which bank episodes are done and re-renders episode 1.
+          git add engine/state.json 2>/dev/null || true
           # the muse's enhanced stories ride with the memory: they ARE
           # the replayable text of every episode (its request budget
           # lives inside state.json and needs no line of its own)
