@@ -1,10 +1,10 @@
 {
- "week": "2026-11-29",
- "generated": "2026-11-29T20:52:58.662530+00:00",
+ "week": "2026-11-30",
+ "generated": "2026-11-30T17:02:41.635334+00:00",
  "hot_formulas": [
   {
    "name": "PLAIN",
-   "videos": 10,
+   "videos": 9,
    "example": "Interview with a Diagnosed Psychopath & Narcissist (feat. Kanika Batra)"
   },
   {
@@ -16,18 +16,18 @@
  "hot_themes": [
   "dating",
   "love",
-  "unspoken",
-  "rules",
-  "someone",
   "interview",
   "diagnosed",
-  "psychopath"
+  "psychopath",
+  "narcissist",
+  "feat",
+  "kanika"
  ],
  "recommended_angles": [
   "Dating \u2014 the plain angle (winning formula x hottest theme this week)",
   "What nobody tells you about dating",
   "7 signs of dating everyone misses"
  ],
- "niche_velocity": 15685.6,
- "our_velocity": 1.9
+ "niche_velocity": 14848.6,
+ "our_velocity": null
 }
