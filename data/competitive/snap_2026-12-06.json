@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "ts": "2026-12-06T20:36:01.582744+00:00",
+ "ts": "2026-12-06T20:54:52.471628+00:00",
  "them": {
   "UCkJEpR7JmS36tajD34Gp4VA": {
    "title": "Psych2Go",
@@ -14,20 +14,20 @@
      "id": "N-AW9nrcomc",
      "title": "Is Living Still Worth it? (Don't Click Away)",
      "published_at": "2026-12-06T14:04:04Z",
-     "views": 46686,
+     "views": 49449,
      "duration_s": 556,
      "age_days": 0.5,
-     "velocity": 93372.0,
+     "velocity": 98898.0,
      "formula": "WARNING"
     },
     {
      "id": "X3WXe24GOP0",
      "title": "What Being Touch Starved Feels Like | An Animated Short Film",
      "published_at": "2026-12-01T13:45:32Z",
-     "views": 244098,
+     "views": 244292,
      "duration_s": 276,
      "age_days": 5.3,
-     "velocity": 46056.2,
+     "velocity": 46092.8,
      "formula": "PLAIN"
     },
     {
@@ -68,7 +68,7 @@
      "id": "BW79g4xCngg",
      "title": "",
      "published_at": "2026-11-20T07:34:11Z",
-     "age_days": 16.5,
+     "age_days": 16.6,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -108,7 +108,7 @@
      "id": "POUF4fhMZ6c",
      "title": "",
      "published_at": "2026-11-02T05:12:07Z",
-     "age_days": 34.6,
+     "age_days": 34.7,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -156,7 +156,7 @@
      "id": "PRNMJhMMsb0",
      "title": "",
      "published_at": "2026-10-04T14:52:17Z",
-     "age_days": 63.2,
+     "age_days": 63.3,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -180,7 +180,7 @@
      "id": "qA8lSgNH6f8",
      "title": "",
      "published_at": "2026-09-17T07:27:03Z",
-     "age_days": 80.5,
+     "age_days": 80.6,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -188,7 +188,7 @@
      "id": "aK-8RoZ7qNw",
      "title": "",
      "published_at": "2026-09-11T22:00:26Z",
-     "age_days": 85.9,
+     "age_days": 86.0,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -300,7 +300,7 @@
      "id": "dGh3oKuV0Dg",
      "title": "",
      "published_at": "2026-07-10T12:17:25Z",
-     "age_days": 149.3,
+     "age_days": 149.4,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -412,7 +412,7 @@
      "id": "02bauxUk_Z0",
      "title": "",
      "published_at": "2026-06-07T07:34:01Z",
-     "age_days": 182.5,
+     "age_days": 182.6,
      "velocity": 0.0,
      "formula": "PLAIN"
     }
@@ -430,40 +430,40 @@
      "id": "jeHKFoEG6VQ",
      "title": "Why Heartbroken People Make the Best Lovers",
      "published_at": "2026-12-06T14:00:22Z",
-     "views": 12644,
+     "views": 13039,
      "duration_s": 71,
      "age_days": 0.5,
-     "velocity": 25288.0,
+     "velocity": 26078.0,
      "formula": "PLAIN"
     },
     {
      "id": "w5hh0q5O4r4",
      "title": "The Importance of Soft Toys",
      "published_at": "2026-12-02T14:00:11Z",
-     "views": 18287,
+     "views": 18330,
      "duration_s": 76,
      "age_days": 4.3,
-     "velocity": 4252.8,
+     "velocity": 4262.8,
      "formula": "PLAIN"
     },
     {
      "id": "2KHOHfz6W5Y",
      "title": "The Weirdness and Unfairness of our Faces",
      "published_at": "2026-12-02T14:00:00Z",
-     "views": 70414,
+     "views": 70485,
      "duration_s": 444,
      "age_days": 4.3,
-     "velocity": 16375.3,
+     "velocity": 16391.9,
      "formula": "PLAIN"
     },
     {
      "id": "t37bY9Ic7qM",
      "title": "Why Maslow's Hierarchy Of Needs Matters",
      "published_at": "2026-11-29T14:00:23Z",
-     "views": 33944,
+     "views": 33962,
      "duration_s": 71,
      "age_days": 7.3,
-     "velocity": 4649.9,
+     "velocity": 4652.3,
      "formula": "PLAIN"
     },
     {
@@ -1088,7 +1088,7 @@
      "id": "GZgIYGaeWy0",
      "title": "",
      "published_at": "2021-02-17T17:05:37Z",
-     "age_days": 2118.1,
+     "age_days": 2118.2,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -1120,7 +1120,7 @@
      "id": "wlGQIxNpzks",
      "title": "",
      "published_at": "2021-01-29T21:56:23Z",
-     "age_days": 2136.9,
+     "age_days": 2137.0,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -1258,10 +1258,10 @@
      "id": "jzIU7dfcepA",
      "title": "What the H3 Scandal Reveals About Infidelity Trauma",
      "published_at": "2026-12-03T19:00:15Z",
-     "views": 128025,
+     "views": 128204,
      "duration_s": 1146,
      "age_days": 3.1,
-     "velocity": 41298.4,
+     "velocity": 41356.1,
      "formula": "PLAIN"
     },
     {
@@ -1830,7 +1830,7 @@
      "id": "kldfg-Oaps0",
      "title": "",
      "published_at": "2026-09-19T12:17:13Z",
-     "age_days": 78.3,
+     "age_days": 78.4,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -1846,7 +1846,7 @@
      "id": "MhwYW5btgY0",
      "title": "",
      "published_at": "2026-09-17T12:20:29Z",
-     "age_days": 80.3,
+     "age_days": 80.4,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -1902,7 +1902,7 @@
      "id": "gnYxooPVFCA",
      "title": "",
      "published_at": "2026-09-08T12:30:07Z",
-     "age_days": 89.3,
+     "age_days": 89.4,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -2072,7 +2072,7 @@
      "id": "l_QSd1YzYuk",
      "title": "",
      "published_at": "2026-09-09T12:29:04Z",
-     "age_days": 88.3,
+     "age_days": 88.4,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -2160,7 +2160,7 @@
      "id": "pDg3Aj43VhQ",
      "title": "",
      "published_at": "2026-09-01T14:43:43Z",
-     "age_days": 96.2,
+     "age_days": 96.3,
      "velocity": 0.0,
      "formula": "PLAIN"
     },

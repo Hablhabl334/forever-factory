@@ -17,13 +17,13 @@ roster: 6 channels | their fresh uploads analyzed: 8 | quota spent: ~9 units
 
 | Title | Channel | Age | Views | V/day | Formula |
 |---|---|---|---|---|---|
-| Is Living Still Worth it? (Don't Click Away) | Psych2Go | 0.5d | 46,686 | 93,372 | WARNING |
-| What Being Touch Starved Feels Like | An Ani | Psych2Go | 5.3d | 244,098 | 46,056 | PLAIN |
-| What the H3 Scandal Reveals About Infidelity | Psychology with  | 3.1d | 128,025 | 41,298 | PLAIN |
-| Why Heartbroken People Make the Best Lovers | The School of Li | 0.5d | 12,644 | 25,288 | PLAIN |
-| The Weirdness and Unfairness of our Faces | The School of Li | 4.3d | 70,414 | 16,375 | PLAIN |
-| Why Maslow's Hierarchy Of Needs Matters | The School of Li | 7.3d | 33,944 | 4,649 | PLAIN |
-| The Importance of Soft Toys | The School of Li | 4.3d | 18,287 | 4,252 | PLAIN |
+| Is Living Still Worth it? (Don't Click Away) | Psych2Go | 0.5d | 49,449 | 98,898 | WARNING |
+| What Being Touch Starved Feels Like | An Ani | Psych2Go | 5.3d | 244,292 | 46,092 | PLAIN |
+| What the H3 Scandal Reveals About Infidelity | Psychology with  | 3.1d | 128,204 | 41,356 | PLAIN |
+| Why Heartbroken People Make the Best Lovers | The School of Li | 0.5d | 13,039 | 26,078 | PLAIN |
+| The Weirdness and Unfairness of our Faces | The School of Li | 4.3d | 70,485 | 16,391 | PLAIN |
+| Why Maslow's Hierarchy Of Needs Matters | The School of Li | 7.3d | 33,962 | 4,652 | PLAIN |
+| The Importance of Soft Toys | The School of Li | 4.3d | 18,330 | 4,262 | PLAIN |
 | Dating: Then vs. Now – Did We Lose Romance? | Psych2Go | 9.3d | 26,102 | 2,806 | VS_COMPARISON |
 
 ## 3. What the niche shipped this week
