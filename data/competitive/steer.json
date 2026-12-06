@@ -1,11 +1,16 @@
 {
- "week": "2026-11-30",
- "generated": "2026-11-30T17:02:41.635334+00:00",
+ "week": "2026-12-06",
+ "generated": "2026-12-06T20:36:04.145841+00:00",
  "hot_formulas": [
   {
    "name": "PLAIN",
-   "videos": 9,
-   "example": "Interview with a Diagnosed Psychopath & Narcissist (feat. Kanika Batra)"
+   "videos": 6,
+   "example": "What Being Touch Starved Feels Like | An Animated Short Film"
+  },
+  {
+   "name": "WARNING",
+   "videos": 1,
+   "example": "Is Living Still Worth it? (Don't Click Away)"
   },
   {
    "name": "VS_COMPARISON",
@@ -14,20 +19,20 @@
   }
  ],
  "hot_themes": [
-  "dating",
-  "love",
-  "interview",
-  "diagnosed",
-  "psychopath",
-  "narcissist",
-  "feat",
-  "kanika"
+  "living",
+  "still",
+  "worth",
+  "don't",
+  "click",
+  "away",
+  "being",
+  "touch"
  ],
  "recommended_angles": [
-  "Dating \u2014 the plain angle (winning formula x hottest theme this week)",
-  "What nobody tells you about dating",
-  "7 signs of dating everyone misses"
+  "Living \u2014 the plain angle (winning formula x hottest theme this week)",
+  "What nobody tells you about living",
+  "7 signs of living everyone misses"
  ],
- "niche_velocity": 14848.6,
+ "niche_velocity": 29262.4,
  "our_velocity": null
 }
