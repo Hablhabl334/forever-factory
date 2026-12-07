@@ -1,6 +1,6 @@
 {
- "week": "2026-12-06",
- "generated": "2026-12-06T20:54:54.373614+00:00",
+ "week": "2026-12-07",
+ "generated": "2026-12-07T17:10:27.953489+00:00",
  "hot_formulas": [
   {
    "name": "PLAIN",
@@ -11,11 +11,6 @@
    "name": "WARNING",
    "videos": 1,
    "example": "Is Living Still Worth it? (Don't Click Away)"
-  },
-  {
-   "name": "VS_COMPARISON",
-   "videos": 1,
-   "example": "Dating: Then vs. Now \u2013 Did We Lose Romance?"
   }
  ],
  "hot_themes": [
@@ -33,6 +28,6 @@
   "What nobody tells you about living",
   "7 signs of living everyone misses"
  ],
- "niche_velocity": 30067.3,
+ "niche_velocity": 47528.4,
  "our_velocity": null
 }
