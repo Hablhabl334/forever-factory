@@ -1,33 +1,38 @@
 {
- "week": "2026-12-07",
- "generated": "2026-12-07T17:10:27.953489+00:00",
+ "week": "2026-12-14",
+ "generated": "2026-12-14T03:48:52.177065+00:00",
  "hot_formulas": [
   {
    "name": "PLAIN",
-   "videos": 6,
-   "example": "What Being Touch Starved Feels Like | An Animated Short Film"
+   "videos": 5,
+   "example": "An estranged mom wrote a book that debunked her own point"
   },
   {
    "name": "WARNING",
-   "videos": 1,
+   "videos": 2,
    "example": "Is Living Still Worth it? (Don't Click Away)"
+  },
+  {
+   "name": "VS_COMPARISON",
+   "videos": 1,
+   "example": "LUST VS LOVE | An Animated Short Film"
   }
  ],
  "hot_themes": [
-  "living",
-  "still",
-  "worth",
+  "love",
   "don't",
-  "click",
-  "away",
-  "being",
-  "touch"
+  "estranged",
+  "wrote",
+  "book",
+  "debunked",
+  "point",
+  "lust"
  ],
  "recommended_angles": [
-  "Living \u2014 the plain angle (winning formula x hottest theme this week)",
-  "What nobody tells you about living",
-  "7 signs of living everyone misses"
+  "Love \u2014 the plain angle (winning formula x hottest theme this week)",
+  "What nobody tells you about love",
+  "7 signs of love everyone misses"
  ],
- "niche_velocity": 47528.4,
+ "niche_velocity": 30624.7,
  "our_velocity": null
 }
