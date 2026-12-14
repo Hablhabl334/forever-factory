@@ -1,10 +1,10 @@
 {
  "week": "2026-12-14",
- "generated": "2026-12-14T03:58:51.252049+00:00",
+ "generated": "2026-12-14T22:51:40.207333+00:00",
  "hot_formulas": [
   {
    "name": "PLAIN",
-   "videos": 5,
+   "videos": 7,
    "example": "An estranged mom wrote a book that debunked her own point"
   },
   {
@@ -19,20 +19,20 @@
   }
  ],
  "hot_themes": [
-  "love",
   "don't",
+  "love",
   "estranged",
   "wrote",
   "book",
   "debunked",
   "point",
-  "lust"
+  "living"
  ],
  "recommended_angles": [
-  "Love \u2014 the plain angle (winning formula x hottest theme this week)",
-  "What nobody tells you about love",
-  "7 signs of love everyone misses"
+  "Don't \u2014 the plain angle (winning formula x hottest theme this week)",
+  "What nobody tells you about don't",
+  "7 signs of don't everyone misses"
  ],
- "niche_velocity": 30650.7,
+ "niche_velocity": 25918.4,
  "our_velocity": null
 }
