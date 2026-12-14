@@ -10,22 +10,22 @@ roster: 6 channels | their fresh uploads analyzed: 9 | quota spent: ~9 units
 | Psychology with Dr. Ana | 707,000 | +2,000 | +1,378,063 | 1 |
 | The School of Life | 9,820,000 | +0 | +1,039,223 | 3 |
 | Practical Psychology | 2,360,000 | +0 | +90,025 | 0 |
-| Love Psychology | 131 | +0 | +11 | 0 |
+| Love Psychology | 131 | +0 | +9 | 0 |
 | Relationship Psychology | 5 | +0 | +8 | 0 |
 
 ## 2. The steal list — their best new videos (views/day)
 
 | Title | Channel | Age | Views | V/day | Formula |
 |---|---|---|---|---|---|
-| An estranged mom wrote a book that debunked  | Psychology with  | 6.4d | 650,084 | 101,575 | PLAIN |
-| LUST VS LOVE | An Animated Short Film | Psych2Go | 1.5d | 79,596 | 53,064 | VS_COMPARISON |
-| Is Living Still Worth it? (Don't Click Away) | Psych2Go | 7.6d | 343,241 | 45,163 | WARNING |
-| Can We Ever Be Sure of Anyone in Love? | The School of Li | 4.6d | 136,940 | 29,769 | PLAIN |
-| How to Panic a Little Less | The School of Li | 0.6d | 11,112 | 18,520 | HOW_TO |
-| Signs You’re Depressed, Not Ungrateful | Psych2Go | 4.5d | 37,084 | 8,240 | PLAIN |
+| An estranged mom wrote a book that debunked  | Psychology with  | 6.4d | 650,278 | 101,605 | PLAIN |
+| LUST VS LOVE | An Animated Short Film | Psych2Go | 1.5d | 79,745 | 53,163 | VS_COMPARISON |
+| Is Living Still Worth it? (Don't Click Away) | Psych2Go | 7.6d | 343,252 | 45,164 | WARNING |
+| Can We Ever Be Sure of Anyone in Love? | The School of Li | 4.6d | 136,965 | 29,775 | PLAIN |
+| How to Panic a Little Less | The School of Li | 0.6d | 11,166 | 18,610 | HOW_TO |
+| Signs You’re Depressed, Not Ungrateful | Psych2Go | 4.5d | 37,096 | 8,243 | PLAIN |
 | Why Heartbroken People Make the Best Lovers | The School of Li | 7.6d | 55,930 | 7,359 | PLAIN |
-| I'm Not Okay.. The Feeling | Psych2Go | 5.6d | 35,253 | 6,295 | PLAIN |
-| Don't Despair | The School of Li | 4.6d | 25,920 | 5,634 | WARNING |
+| I'm Not Okay.. The Feeling | Psych2Go | 5.6d | 35,260 | 6,296 | PLAIN |
+| Don't Despair | The School of Li | 4.6d | 25,936 | 5,638 | WARNING |
 
 ## 3. What the niche shipped this week
 

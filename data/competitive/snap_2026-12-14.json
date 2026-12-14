@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "ts": "2026-12-14T03:48:49.687851+00:00",
+ "ts": "2026-12-14T03:58:49.455385+00:00",
  "them": {
   "UCkJEpR7JmS36tajD34Gp4VA": {
    "title": "Psych2Go",
@@ -14,40 +14,40 @@
      "id": "0v1w8kaUJ4s",
      "title": "LUST VS LOVE | An Animated Short Film",
      "published_at": "2026-12-12T14:48:03Z",
-     "views": 79596,
+     "views": 79745,
      "duration_s": 402,
      "age_days": 1.5,
-     "velocity": 53064.0,
+     "velocity": 53163.3,
      "formula": "VS_COMPARISON"
     },
     {
      "id": "fLEZX2joM48",
      "title": "Signs You\u2019re Depressed, Not Ungrateful",
      "published_at": "2026-12-09T15:00:37Z",
-     "views": 37084,
+     "views": 37096,
      "duration_s": 52,
      "age_days": 4.5,
-     "velocity": 8240.9,
+     "velocity": 8243.6,
      "formula": "PLAIN"
     },
     {
      "id": "EVbq_zi9q1k",
      "title": "I'm Not Okay.. The Feeling",
      "published_at": "2026-12-08T12:26:21Z",
-     "views": 35253,
+     "views": 35260,
      "duration_s": 44,
      "age_days": 5.6,
-     "velocity": 6295.2,
+     "velocity": 6296.4,
      "formula": "PLAIN"
     },
     {
      "id": "N-AW9nrcomc",
      "title": "Is Living Still Worth it? (Don't Click Away)",
      "published_at": "2026-12-06T14:04:04Z",
-     "views": 343241,
+     "views": 343252,
      "duration_s": 556,
      "age_days": 7.6,
-     "velocity": 45163.3,
+     "velocity": 45164.7,
      "formula": "WARNING"
     },
     {
@@ -94,7 +94,7 @@
      "id": "BW79g4xCngg",
      "title": "",
      "published_at": "2026-11-20T07:34:11Z",
-     "age_days": 23.8,
+     "age_days": 23.9,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -206,7 +206,7 @@
      "id": "qA8lSgNH6f8",
      "title": "",
      "published_at": "2026-09-17T07:27:03Z",
-     "age_days": 87.8,
+     "age_days": 87.9,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -326,7 +326,7 @@
      "id": "dGh3oKuV0Dg",
      "title": "",
      "published_at": "2026-07-10T12:17:25Z",
-     "age_days": 156.6,
+     "age_days": 156.7,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -432,30 +432,30 @@
      "id": "ebYWkiAg7IU",
      "title": "How to Panic a Little Less",
      "published_at": "2026-12-13T14:00:10Z",
-     "views": 11112,
+     "views": 11166,
      "duration_s": 90,
      "age_days": 0.6,
-     "velocity": 18520.0,
+     "velocity": 18610.0,
      "formula": "HOW_TO"
     },
     {
      "id": "Kj5Y2JDVn5c",
      "title": "Can We Ever Be Sure of Anyone in Love?",
      "published_at": "2026-12-09T14:00:31Z",
-     "views": 136940,
+     "views": 136965,
      "duration_s": 196,
      "age_days": 4.6,
-     "velocity": 29769.6,
+     "velocity": 29775.0,
      "formula": "PLAIN"
     },
     {
      "id": "Ed-fFIf4p_k",
      "title": "Don't Despair",
      "published_at": "2026-12-09T14:00:22Z",
-     "views": 25920,
+     "views": 25936,
      "duration_s": 78,
      "age_days": 4.6,
-     "velocity": 5634.8,
+     "velocity": 5638.3,
      "formula": "WARNING"
     },
     {
@@ -1090,7 +1090,7 @@
      "id": "GZgIYGaeWy0",
      "title": "",
      "published_at": "2021-02-17T17:05:37Z",
-     "age_days": 2125.4,
+     "age_days": 2125.5,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -1122,7 +1122,7 @@
      "id": "wlGQIxNpzks",
      "title": "",
      "published_at": "2021-01-29T21:56:23Z",
-     "age_days": 2144.2,
+     "age_days": 2144.3,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -1260,10 +1260,10 @@
      "id": "I0wsan7VtrA",
      "title": "An estranged mom wrote a book that debunked her own point",
      "published_at": "2026-12-07T19:00:25Z",
-     "views": 650084,
+     "views": 650278,
      "duration_s": 1353,
      "age_days": 6.4,
-     "velocity": 101575.6,
+     "velocity": 101605.9,
      "formula": "PLAIN"
     },
     {
@@ -1664,7 +1664,7 @@
    "title": "Love Psychology",
    "handle": "@lovepsychology-d7q",
    "subs": 131,
-   "views": 23248,
+   "views": 23246,
    "video_count": 42,
    "uploads_playlist": "UUmSCjzNN4gc7t_FIU5hW3Mw",
    "recent": [
@@ -1832,7 +1832,7 @@
      "id": "kldfg-Oaps0",
      "title": "",
      "published_at": "2026-09-19T12:17:13Z",
-     "age_days": 85.6,
+     "age_days": 85.7,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -1848,7 +1848,7 @@
      "id": "MhwYW5btgY0",
      "title": "",
      "published_at": "2026-09-17T12:20:29Z",
-     "age_days": 87.6,
+     "age_days": 87.7,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -2162,7 +2162,7 @@
      "id": "pDg3Aj43VhQ",
      "title": "",
      "published_at": "2026-09-01T14:43:43Z",
-     "age_days": 103.5,
+     "age_days": 103.6,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
