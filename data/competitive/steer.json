@@ -1,16 +1,16 @@
 {
- "week": "2026-12-14",
- "generated": "2026-12-14T22:51:40.207333+00:00",
+ "week": "2026-12-20",
+ "generated": "2026-12-20T17:22:06.636938+00:00",
  "hot_formulas": [
   {
    "name": "PLAIN",
-   "videos": 7,
-   "example": "An estranged mom wrote a book that debunked her own point"
+   "videos": 9,
+   "example": "What Hypersexuality Really Is (It's Not What You Think)"
   },
   {
-   "name": "WARNING",
-   "videos": 2,
-   "example": "Is Living Still Worth it? (Don't Click Away)"
+   "name": "HOW_TO",
+   "videos": 3,
+   "example": "Jane Fonda just showed parents how to take accountability"
   },
   {
    "name": "VS_COMPARISON",
@@ -19,20 +19,20 @@
   }
  ],
  "hot_themes": [
-  "don't",
+  "psychology",
+  "it's",
   "love",
-  "estranged",
-  "wrote",
-  "book",
-  "debunked",
-  "point",
-  "living"
+  "theschooloflife",
+  "feel",
+  "relationship",
+  "hypersexuality",
+  "think"
  ],
  "recommended_angles": [
-  "Don't \u2014 the plain angle (winning formula x hottest theme this week)",
-  "What nobody tells you about don't",
-  "7 signs of don't everyone misses"
+  "Psychology \u2014 the plain angle (winning formula x hottest theme this week)",
+  "What nobody tells you about psychology",
+  "7 signs of psychology everyone misses"
  ],
- "niche_velocity": 25918.4,
+ "niche_velocity": 13811.7,
  "our_velocity": null
 }
