@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "ts": "2026-12-27T18:06:43.933711+00:00",
+ "ts": "2026-12-27T18:13:50.548810+00:00",
  "them": {
   "UCkJEpR7JmS36tajD34Gp4VA": {
    "title": "Psych2Go",
@@ -14,30 +14,30 @@
      "id": "tJZclwuA0q0",
      "title": "Are Depressed People More Logical?",
      "published_at": "2026-12-26T19:09:20Z",
-     "views": 33383,
+     "views": 33409,
      "duration_s": 641,
      "age_days": 1.0,
-     "velocity": 33383.0,
+     "velocity": 33409.0,
      "formula": "PLAIN"
     },
     {
      "id": "oCgQts0yh_Q",
      "title": "Before Christmas Ends, Please Watch This \u2764",
      "published_at": "2026-12-24T23:40:35Z",
-     "views": 13311,
+     "views": 13321,
      "duration_s": 25,
      "age_days": 2.8,
-     "velocity": 4753.9,
+     "velocity": 4757.5,
      "formula": "PLAIN"
     },
     {
      "id": "XpvCqDYe6ww",
      "title": "You don't have to be happy today \ud83d\udda4 #grief #mentalhealthmatters #holidays",
      "published_at": "2026-12-23T18:08:00Z",
-     "views": 21580,
+     "views": 21582,
      "duration_s": 147,
      "age_days": 4.0,
-     "velocity": 5395.0,
+     "velocity": 5395.5,
      "formula": "WARNING"
     },
     {
@@ -54,20 +54,20 @@
      "id": "LdyIOGG1348",
      "title": "Watch When You're Ready | An Animated Short Film",
      "published_at": "2026-12-20T19:24:31Z",
-     "views": 42390,
+     "views": 42391,
      "duration_s": 601,
-     "age_days": 6.9,
-     "velocity": 6143.5,
+     "age_days": 7.0,
+     "velocity": 6055.9,
      "formula": "PLAIN"
     },
     {
      "id": "vBEsGp2OGIc",
      "title": "What Hypersexuality Really Is (It's Not What You Think)",
      "published_at": "2026-12-19T18:14:02Z",
-     "views": 245702,
+     "views": 245762,
      "duration_s": 590,
      "age_days": 8.0,
-     "velocity": 30712.8,
+     "velocity": 30720.2,
      "formula": "PLAIN"
     },
     {
@@ -84,10 +84,10 @@
      "id": "EjGsCtW2RaI",
      "title": "QUIZ: Who are you, exactly? (Self Test)",
      "published_at": "2026-12-18T04:22:31Z",
-     "views": 71343,
+     "views": 71355,
      "duration_s": 550,
      "age_days": 9.6,
-     "velocity": 7431.6,
+     "velocity": 7432.8,
      "formula": "PLAIN"
     },
     {
@@ -422,7 +422,7 @@
      "id": "QuYdQH8juJ4",
      "title": "",
      "published_at": "2026-06-29T16:57:27Z",
-     "age_days": 181.0,
+     "age_days": 181.1,
      "velocity": 0.0,
      "formula": "PLAIN"
     }
@@ -440,30 +440,30 @@
      "id": "e51gawxgAt0",
      "title": "Donald Winicott",
      "published_at": "2026-12-24T14:00:00Z",
-     "views": 23227,
+     "views": 23242,
      "duration_s": 62,
      "age_days": 3.2,
-     "velocity": 7258.4,
+     "velocity": 7263.1,
      "formula": "PLAIN"
     },
     {
      "id": "KxEOz3s6jEs",
      "title": "Why People Fall in Love in War",
      "published_at": "2026-12-23T14:00:38Z",
-     "views": 65066,
+     "views": 65080,
      "duration_s": 174,
      "age_days": 4.2,
-     "velocity": 15491.9,
+     "velocity": 15495.2,
      "formula": "PLAIN"
     },
     {
      "id": "JcOjFeHWM7E",
      "title": "How to Know Yourself #theschooloflife",
      "published_at": "2026-12-19T14:00:21Z",
-     "views": 16979,
+     "views": 16980,
      "duration_s": 92,
      "age_days": 8.2,
-     "velocity": 2070.6,
+     "velocity": 2070.7,
      "formula": "HOW_TO"
     },
     {
@@ -1266,10 +1266,10 @@
      "id": "AAOuG9dXxzE",
      "title": "Jane Fonda just showed parents how to take accountability",
      "published_at": "2026-12-17T20:12:29Z",
-     "views": 135007,
+     "views": 135022,
      "duration_s": 1251,
      "age_days": 9.9,
-     "velocity": 13637.1,
+     "velocity": 13638.6,
      "formula": "HOW_TO"
     },
     {
@@ -2192,7 +2192,7 @@
      "id": "tGN41bvK_rc",
      "title": "",
      "published_at": "2026-09-02T04:58:20Z",
-     "age_days": 116.5,
+     "age_days": 116.6,
      "velocity": 0.0,
      "formula": "PLAIN"
     },
@@ -2240,7 +2240,7 @@
      "id": "XVTae75VsGA",
      "title": "",
      "published_at": "2026-08-29T12:06:58Z",
-     "age_days": 120.2,
+     "age_days": 120.3,
      "velocity": 0.0,
      "formula": "PLAIN"
     }
