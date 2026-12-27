@@ -1,38 +1,38 @@
 {
- "week": "2026-12-21",
- "generated": "2026-12-21T13:09:18.529484+00:00",
+ "week": "2026-12-27",
+ "generated": "2026-12-27T18:06:46.247188+00:00",
  "hot_formulas": [
   {
    "name": "PLAIN",
-   "videos": 10,
-   "example": "What Hypersexuality Really Is (It's Not What You Think)"
+   "videos": 9,
+   "example": "Are Depressed People More Logical?"
   },
   {
    "name": "HOW_TO",
-   "videos": 3,
+   "videos": 2,
    "example": "Jane Fonda just showed parents how to take accountability"
   },
   {
-   "name": "VS_COMPARISON",
+   "name": "WARNING",
    "videos": 1,
-   "example": "LUST VS LOVE | An Animated Short Film"
+   "example": "You don't have to be happy today \ud83d\udda4 #grief #mentalhealthmatters #holidays"
   }
  ],
  "hot_themes": [
-  "psychology",
+  "people",
   "it's",
+  "holidays",
   "animated",
   "film",
-  "love",
-  "theschooloflife",
-  "feel",
-  "relationship"
+  "depressed",
+  "logical",
+  "hypersexuality"
  ],
  "recommended_angles": [
-  "Psychology \u2014 the plain angle (winning formula x hottest theme this week)",
-  "What nobody tells you about psychology",
-  "7 signs of psychology everyone misses"
+  "People \u2014 the plain angle (winning formula x hottest theme this week)",
+  "What nobody tells you about people",
+  "7 signs of people everyone misses"
  ],
- "niche_velocity": 14845.1,
+ "niche_velocity": 11761.6,
  "our_velocity": null
 }
