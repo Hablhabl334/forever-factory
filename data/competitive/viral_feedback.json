@@ -1,20 +1,20 @@
 {
- "week": "2026-12-27",
- "episodes": 15,
+ "week": "2026-12-28",
+ "episodes": 14,
  "generated": "src/viral.py",
- "median_first_week_views": 1,
+ "median_first_week_views": 3.0,
  "by_formula": [
   {
    "name": "HOW_TO",
    "n": 2,
    "mean_views": 8.5,
-   "ratio": 8.5
+   "ratio": 2.83
   },
   {
    "name": "PLAIN",
-   "n": 13,
-   "mean_views": 4.5,
-   "ratio": 4.54
+   "n": 12,
+   "mean_views": 4.8,
+   "ratio": 1.61
   }
  ],
  "by_band": [
@@ -22,19 +22,19 @@
    "name": "high(75+)",
    "n": 1,
    "mean_views": 6,
-   "ratio": 6.0
+   "ratio": 2.0
   },
   {
    "name": "mid(60-74)",
-   "n": 7,
-   "mean_views": 3.6,
-   "ratio": 3.57
+   "n": 6,
+   "mean_views": 4,
+   "ratio": 1.33
   },
   {
    "name": "low(<60)",
    "n": 7,
    "mean_views": 6.4,
-   "ratio": 6.43
+   "ratio": 2.14
   }
  ],
  "best": [
